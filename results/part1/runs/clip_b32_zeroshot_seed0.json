@@ -1,0 +1,39 @@
+{
+  "mode": "zero-shot (prompt ensemble)",
+  "model": "clip_b32_zeroshot",
+  "seed": 0,
+  "prompts": {
+    "Anthracnose": [
+      "a photo of a jujube leaf with anthracnose.",
+      "a close-up photo of a jujube leaf with anthracnose disease.",
+      "a photo of a ziziphus leaf with anthracnose.",
+      "a leaf infected with anthracnose."
+    ],
+    "Healthy": [
+      "a photo of a healthy jujube leaf.",
+      "a close-up photo of a healthy green jujube leaf.",
+      "a photo of a healthy ziziphus leaf.",
+      "a healthy leaf with no disease."
+    ],
+    "Insect Damage": [
+      "a photo of a jujube leaf with insect damage.",
+      "a close-up photo of a jujube leaf damaged by insects.",
+      "a photo of a ziziphus leaf with insect damage.",
+      "a leaf with holes eaten by insects."
+    ],
+    "Powdery Mildew": [
+      "a photo of a jujube leaf with powdery mildew.",
+      "a close-up photo of a jujube leaf with powdery mildew disease.",
+      "a photo of a ziziphus leaf with powdery mildew.",
+      "a leaf infected with powdery mildew."
+    ],
+    "Yellow Leaf": [
+      "a photo of a jujube leaf with yellowing.",
+      "a close-up photo of a yellow jujube leaf.",
+      "a photo of a yellowing ziziphus leaf.",
+      "a yellow, discoloured leaf."
+    ]
+  },
+  "best_val_macro_f1": 0.24308765596223977,
+  "backbone": "open_clip ViT-B-32 openai"
+}

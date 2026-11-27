@@ -1,0 +1,8 @@
+{
+  "mode": "linear probe (frozen CLIP image encoder)",
+  "backbone": "open_clip ViT-B-32 openai",
+  "model": "clip_b32_linear",
+  "seed": 2,
+  "chosen_C": 0.01,
+  "best_val_macro_f1": 0.8085461890970087
+}

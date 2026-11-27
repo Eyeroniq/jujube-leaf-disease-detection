@@ -1,0 +1,97 @@
+{
+  "diu": {
+    "n_windows": 573,
+    "pool_sizes": {
+      "trainval": 364,
+      "test": 209
+    },
+    "season_means": {
+      "S_pm": {
+        "monsoon": 0.931,
+        "post-monsoon": 0.448,
+        "winter": 0.113,
+        "summer": 0.323
+      },
+      "S_an": {
+        "monsoon": 0.969,
+        "post-monsoon": 0.753,
+        "winter": 0.28,
+        "summer": 0.6
+      },
+      "S_h": {
+        "monsoon": 0.026,
+        "post-monsoon": 0.245,
+        "winter": 0.718,
+        "summer": 0.398
+      },
+      "kumar_fav_frac": {
+        "monsoon": 0.155,
+        "post-monsoon": 0.599,
+        "winter": 0.761,
+        "summer": 0.073
+      }
+    },
+    "top_season_S_pm": "monsoon",
+    "top_season_S_an": "monsoon"
+  },
+  "rahuri": {
+    "n_windows": 573,
+    "pool_sizes": {
+      "trainval": 364,
+      "test": 209
+    },
+    "season_means": {
+      "S_pm": {
+        "monsoon": 0.934,
+        "post-monsoon": 0.489,
+        "winter": 0.128,
+        "summer": 0.189
+      },
+      "S_an": {
+        "monsoon": 0.876,
+        "post-monsoon": 0.564,
+        "winter": 0.14,
+        "summer": 0.096
+      },
+      "S_h": {
+        "monsoon": 0.046,
+        "post-monsoon": 0.4,
+        "winter": 0.835,
+        "summer": 0.789
+      },
+      "kumar_fav_frac": {
+        "monsoon": 0.622,
+        "post-monsoon": 0.731,
+        "winter": 0.307,
+        "summer": 0.005
+      }
+    },
+    "top_season_S_pm": "monsoon",
+    "top_season_S_an": "monsoon"
+  },
+  "diu_collection_window_2025": {
+    "S_pm_mean": 0.3844823969260144,
+    "S_an_mean": 0.7505182944330235,
+    "kumar_mean": 0.5465838509316769,
+    "S_pm_clim_median": 0.3778554301965009,
+    "S_an_clim_median": 0.767670080255155,
+    "by_month_2025": {
+      "S_pm": {
+        "10": 0.586,
+        "11": 0.256,
+        "12": 0.084
+      },
+      "S_an": {
+        "10": 0.937,
+        "11": 0.652,
+        "12": 0.398
+      },
+      "S_h": {
+        "10": 0.063,
+        "11": 0.348,
+        "12": 0.602
+      }
+    }
+  }
+}
+example note: Season: post-monsoon. Past 14 days: mean max temp 28.9 °C, mean min temp 19.3 °C, morning humidity 89 %, afternoon humidity 56 %, rain on 1 day (22 mm), on average 3.7 hours per day above 90 % humidity, mean wind 1.1 m/s, mostly sunny. Cultivar: not recorded.

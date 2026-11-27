@@ -1,0 +1,10 @@
+seed,split,Anthracnose,Healthy,Insect Damage,Powdery Mildew,Yellow Leaf,total
+0,test,37,30,27,11,45,150
+0,train,170,142,127,52,210,701
+0,val,39,30,28,11,45,153
+1,test,37,30,27,11,45,150
+1,train,172,142,128,52,210,704
+1,val,37,30,27,11,45,150
+2,test,37,30,28,11,46,152
+2,train,170,142,127,52,209,700
+2,val,39,30,27,11,45,152

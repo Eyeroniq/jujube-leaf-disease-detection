@@ -1,0 +1,20 @@
+                     variable  published_r_pooled  ours_r_pooled  ours_p  ours_r_2018_19  ours_r_2019_20 sign_agrees  abs_diff
+                         Tmin                0.79          0.618   0.002           0.358           0.688        True     0.172
+          Morning RH (07 LST)                0.74          0.240   0.270           0.881          -0.679        True     0.500
+                   Wind speed                0.74          0.532   0.009           0.364           0.744        True     0.208
+   Sunshine proxy (ALLSKY_KT)               -0.71         -0.360   0.092          -0.357          -0.443        True     0.350
+          Evening RH (14 LST)                0.57          0.277   0.200           0.711           0.325        True     0.293
+                         Tmax               -0.41         -0.077   0.728          -0.724           0.684        True     0.333
+                     Rainfall               -0.12          0.220   0.314           0.270           0.259       False     0.340
+        Rainy days (>=2.5 mm)               -0.02          0.264   0.223           0.383           0.287       False     0.284
+         S_pm composite score                 NaN          0.474   0.022           0.742           0.555         NaN       NaN
+Kumar favourable-day fraction                 NaN          0.214   0.328           0.679          -0.771         NaN       NaN
+
+                              model   train    test  n_train  n_test    MAE      r
+ mean of training season (baseline) 2018-19 2019-20       10      13 11.137    NaN
+ mean of training season (baseline) 2019-20 2018-19       13      10  6.547    NaN
+            S_pm only (1 predictor) 2018-19 2019-20       10      13 11.160  0.555
+            S_pm only (1 predictor) 2019-20 2018-19       13      10 15.220  0.742
+Tmin + morning RH (top-2 published) 2018-19 2019-20       10      13 19.865 -0.753
+Tmin + morning RH (top-2 published) 2019-20 2018-19       13      10 53.069 -0.899
+{'n_observations': 23, 'r_critical_p05': np.float64(0.41324703053361167), 'di_sources': {'re-digitised (ours)': 17, 'stated in text': 6}, 'sign_agreement': '6/8'}

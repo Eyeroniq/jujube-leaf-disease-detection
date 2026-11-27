@@ -1,0 +1,8 @@
+{
+  "mode": "frozen features + logistic regression (CPU fallback)",
+  "backbone": "vit_base_patch16_224.augreg2_in21k_ft_in1k",
+  "model": "vit_b16_frozen_lr",
+  "seed": 0,
+  "chosen_C": 0.01,
+  "best_val_macro_f1": 0.8064208195618331
+}

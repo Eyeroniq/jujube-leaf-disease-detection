@@ -1,0 +1,15 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[densenet121_seed2] ep01 loss 0.8254 val F1 0.5373 acc 0.6382 (111s)
+[densenet121_seed2] ep02 loss 0.4598 val F1 0.8149 acc 0.8618 (106s)
+[densenet121_seed2] ep03 loss 0.3616 val F1 0.7855 acc 0.8421 (107s)
+[densenet121_seed2] ep04 loss 0.4103 val F1 0.8160 acc 0.8618 (108s)
+[densenet121_seed2] ep05 loss 0.3219 val F1 0.8244 acc 0.8750 (109s)
+[densenet121_seed2] ep06 loss 0.2481 val F1 0.7932 acc 0.8421 (108s)
+[densenet121_seed2] ep07 loss 0.2693 val F1 0.8070 acc 0.8618 (109s)
+[densenet121_seed2] ep08 loss 0.2411 val F1 0.8466 acc 0.8750 (110s)
+[densenet121_seed2] ep09 loss 0.1795 val F1 0.8251 acc 0.8750 (103s)
+[densenet121_seed2] ep10 loss 0.1460 val F1 0.8278 acc 0.8816 (102s)
+[densenet121_seed2] ep11 loss 0.1544 val F1 0.8201 acc 0.8750 (102s)
+[densenet121_seed2] ep12 loss 0.1403 val F1 0.8361 acc 0.8882 (102s)
+[densenet121_seed2] early stop at epoch 12
+[densenet121_seed2] done: best val F1 0.8466 @ep8, 21.5 min

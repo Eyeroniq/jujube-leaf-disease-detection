@@ -1,0 +1,17 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[densenet121_seed0] ep01 loss 0.8677 val F1 0.6002 acc 0.6078 (106s)
+[densenet121_seed0] ep02 loss 0.5075 val F1 0.7885 acc 0.7843 (111s)
+[densenet121_seed0] ep03 loss 0.3930 val F1 0.8054 acc 0.8105 (103s)
+[densenet121_seed0] ep04 loss 0.3645 val F1 0.7889 acc 0.7908 (104s)
+[densenet121_seed0] ep05 loss 0.3160 val F1 0.8096 acc 0.8366 (102s)
+[densenet121_seed0] ep06 loss 0.2811 val F1 0.8021 acc 0.8431 (101s)
+[densenet121_seed0] ep07 loss 0.2511 val F1 0.8498 acc 0.8562 (101s)
+[densenet121_seed0] ep08 loss 0.2436 val F1 0.8448 acc 0.8497 (103s)
+[densenet121_seed0] ep09 loss 0.2157 val F1 0.8514 acc 0.8693 (101s)
+[densenet121_seed0] ep10 loss 0.1685 val F1 0.8447 acc 0.8497 (103s)
+[densenet121_seed0] ep11 loss 0.1661 val F1 0.8539 acc 0.8562 (104s)
+[densenet121_seed0] ep12 loss 0.1331 val F1 0.8490 acc 0.8562 (106s)
+[densenet121_seed0] ep13 loss 0.1301 val F1 0.8621 acc 0.8693 (104s)
+[densenet121_seed0] ep14 loss 0.1303 val F1 0.8593 acc 0.8693 (105s)
+[densenet121_seed0] ep15 loss 0.1289 val F1 0.8385 acc 0.8562 (105s)
+[densenet121_seed0] done: best val F1 0.8621 @ep13, 26.2 min

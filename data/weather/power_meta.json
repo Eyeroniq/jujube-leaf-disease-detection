@@ -1,0 +1,14 @@
+{
+  "latitude": 19.38,
+  "longitude": 74.64,
+  "site_note": "ICAR AICRP Maize centre, MPKV Rahuri (19.38 N, 74.64 E); same POWER cell as Rahuri town",
+  "daily_params": "T2M_MAX,T2M_MIN,T2M,RH2M,PRECTOTCORR,WS2M,ALLSKY_SFC_SW_DWN,ALLSKY_KT",
+  "hourly_params": "RH2M,T2M",
+  "community": "AG",
+  "hourly_time_standard": "LST",
+  "period": "2015-01-01..2025-12-31",
+  "accessed": "2026-11-26",
+  "acknowledgement": "The data was obtained from the National Aeronautics and Space Administration (NASA) Langley Research Center (LaRC) Prediction of Worldwide Energy Resource (POWER) Project funded through the NASA Earth Science Division.",
+  "citation_daily": "POWER Daily API, accessed 2026-11-26",
+  "citation_hourly": "POWER Hourly API, accessed 2026-11-26"
+}

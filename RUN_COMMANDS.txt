@@ -1,0 +1,174 @@
+JUJUBE LEAF DEMO - ALL COMMANDS
+===============================
+Windows 11, CPU only, Python 3.13. Run everything in PowerShell from the project folder:
+
+    cd <project folder>
+
+Every script is run with "python -I" (isolated mode) because the downloaded data is untrusted.
+Tip: training is much faster with OneDrive paused (it syncs every file the scripts write).
+
+
+------------------------------------------------------------------
+QUICK START (everything is already trained - just use / check it)
+------------------------------------------------------------------
+
+1. Start the app (opens at http://127.0.0.1:8501)
+    .venv\Scripts\python.exe -m streamlit run app\app.py --server.address 127.0.0.1
+
+   Demo photo for image + environment:  data\test\anthracnose\anthracnose_05.jpg
+   (image only says Yellow Leaf; with post-monsoon weather, e.g. 20 Oct 2025, image + environment says Anthracnose)
+
+2. Accuracy, F1, precision/recall, confusion matrix, confidence and calibration:
+   IMAGE ONLY vs IMAGE + ENVIRONMENT (SIMULATED), all three test sets
+    .venv\Scripts\python.exe -I src\show_metrics.py
+
+   Options:
+    .venv\Scripts\python.exe -I src\show_metrics.py --v2-seed 0 --pair-seed 3     (another run: seeds 0/1/2, pairing 0-4)
+    .venv\Scripts\python.exe -I src\show_metrics.py --alpha 0.5                   (weaker simulated rules: 0, 0.5 or 1)
+    .venv\Scripts\python.exe -I src\show_metrics.py --no-yellow-rule              (without the ASSUMED yellow-leaf rule)
+   Output is also saved to results\part9\metrics_seed<S>_pair<P>_alpha<A>_yrule.txt
+
+   Headline numbers it prints (mean of 3 image seeds x 5 simulated pairings, SIMULATED dates + assumed yellow rule):
+     Test set              Image only   Image + environment
+     39 Dhaka photos       77.8%        86.5% (+8.7)
+     45 old Dhaka photos   89.6%        92.4% (+2.8)
+     Original test split   86.3%        92.3% (+6.0)
+     (with the photos' REAL dates: 39 Dhaka 55.6%, 45 old Dhaka 68.3%)
+
+3. Other result tables (already computed):
+    .venv\Scripts\python.exe -I src\part7_analyze.py        (old model vs v2, 3 seeds, image only)
+    .venv\Scripts\python.exe -I src\part6_compare.py        (old vs v1 vs v2, seed 0)
+   Written summaries: results\part6\RESULTS_SUMMARY.md and LIMITATIONS.md
+
+
+------------------------------------------------------------------
+RE-RUN ONLY THE IMAGE + ENVIRONMENT SIMULATION (Part 9, ~10-20 min)
+------------------------------------------------------------------
+Needs results\part7\logits\*.npz (see step 12 below) - already present.
+
+    .venv\Scripts\python.exe -I src\part9_env_fusion.py --yellow-rule
+        -> results\part9\env_fusion_summary_yrule.csv, env_fusion_runs_yrule.csv,
+           app\artifacts\env_fusion_SIMULATED_yrule.pkl (the model the app uses)
+    .venv\Scripts\python.exe -I src\part9_env_fusion.py
+        -> same without the assumed yellow-leaf rule (results\part9\env_fusion_summary.csv)
+    .venv\Scripts\python.exe -I src\show_metrics.py
+
+
+------------------------------------------------------------------
+FULL PIPELINE FROM SCRATCH (in this order)
+------------------------------------------------------------------
+
+0. Setup
+    python -m venv .venv
+    .venv\Scripts\python.exe -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+    .venv\Scripts\python.exe -m pip install -r requirements.txt
+   Data needed in data\raw\ : the original dataset (Anik et al. 2026, Mendeley Data V4) and the Dhaka dataset
+   (Mendeley 58py9f3nsy v1) zip in data\raw\dhaka_58py9f3nsy\download\ .
+
+Part 0 - clean the original dataset
+1.  .venv\Scripts\python.exe -I src\part0_prepare.py
+2.  .venv\Scripts\python.exe -I src\part0_dup_candidates.py
+    (human review in data\clean\duplicate_review.csv and data\clean\exclusions.csv, then run step 1 again)
+
+Part 1 - image models (original data only)
+3.  .venv\Scripts\python.exe -I src\data.py                                         (splits, seeds 0 1 2)
+4.  .venv\Scripts\python.exe -I src\part1_finetune.py --model densenet121 --seed 0  (repeat for seeds 1, 2 and for
+    models efficientnet_b0, mobilenetv3_large, resnet50; ~4 h total on CPU)
+5.  .venv\Scripts\python.exe -I src\part1_frozen.py
+6.  .venv\Scripts\python.exe -I src\part1_report.py                                 (benchmark + model selection)
+
+Weather (NASA POWER) and Part 3 rule check
+7.  .venv\Scripts\python.exe -I src\weather_download.py --site rahuri
+    .venv\Scripts\python.exe -I src\weather_download.py --site diu
+8.  .venv\Scripts\python.exe -I src\part3_digitise_fig1.py
+    .venv\Scripts\python.exe -I src\part3_simulator_check.py
+
+Part 2 - first multimodal protocol (SIMULATED pairing, frozen ImageNet features)
+9.  .venv\Scripts\python.exe -I src\part2_env.py
+    .venv\Scripts\python.exe -I src\part2_run.py
+    .venv\Scripts\python.exe -I src\part2_report.py
+    .venv\Scripts\python.exe -I src\build_app.py
+
+Parts 5-6 - Dhaka dataset: independent test set + extra training photos
+10. .venv\Scripts\python.exe -I src\part6_dhaka_prepare.py     (EXIF, leaf crops, same-leaf checks, candidates)
+    .venv\Scripts\python.exe -I src\part6_finalize.py          (writes data\test and extra_train_dhaka.csv)
+    .venv\Scripts\python.exe -I src\part6_verify.py            (checks no test leaf is in training)
+
+11. Train v2 (original + Dhaka, Dhaka validation split), 3 seeds, ~1 h each:
+    .venv\Scripts\python.exe -I src\part1_finetune.py --model densenet121 --seed 0 --extra-train dhaka --extra-val-frac 0.15
+    .venv\Scripts\python.exe -I src\part1_finetune.py --model densenet121 --seed 1 --extra-train dhaka --extra-val-frac 0.15
+    .venv\Scripts\python.exe -I src\part1_finetune.py --model densenet121 --seed 2 --extra-train dhaka --extra-val-frac 0.15
+    (optional v1: --extra-train dhaka without --extra-val-frac)
+
+    External test (per model; --test-dir test_old45 for the old 45 photos):
+    .venv\Scripts\python.exe -I src\part5_external_test.py --leafcrop
+    .venv\Scripts\python.exe -I src\part5_external_test.py --model-suffix _plusdhaka_v2 --leafcrop
+    .venv\Scripts\python.exe -I src\part5_external_test.py --model-suffix _plusdhaka_v2 --leafcrop --test-dir test_old45
+    .venv\Scripts\python.exe -I src\part6_compare.py
+
+Part 7 - old model vs v2 over 3 seeds (image only)
+12. .venv\Scripts\python.exe -I src\part7_logits.py --seed 0
+    .venv\Scripts\python.exe -I src\part7_logits.py --seed 1
+    .venv\Scripts\python.exe -I src\part7_logits.py --seed 2
+    .venv\Scripts\python.exe -I src\part7_logits.py --seed 0 --suffix _plusdhaka_v2
+    .venv\Scripts\python.exe -I src\part7_logits.py --seed 1 --suffix _plusdhaka_v2
+    .venv\Scripts\python.exe -I src\part7_logits.py --seed 2 --suffix _plusdhaka_v2
+    .venv\Scripts\python.exe -I src\part7_analyze.py
+
+Part 8 - image + weather on the photos' REAL dates
+13. .venv\Scripts\python.exe -I -c "import sys; sys.path.insert(0,'src'); from inference import build_oct_dec_text_heads as b; b()"
+    .venv\Scripts\python.exe -I src\part8_weather_fusion.py
+
+Part 9 - multimodal image + environment with SIMULATED dates (the demo result)
+14. .venv\Scripts\python.exe -I src\part9_env_fusion.py
+    .venv\Scripts\python.exe -I src\part9_env_fusion.py --yellow-rule
+    .venv\Scripts\python.exe -I src\show_metrics.py
+
+App and results page
+15. app\artifacts\app_model.json selects the app's image model (v2, seed 1, leaf crop). Delete it to use the
+    original model.
+    .venv\Scripts\python.exe -m streamlit run app\app.py --server.address 127.0.0.1
+    .venv\Scripts\python.exe -I src\make_report.py          (report\index.html)
+
+
+------------------------------------------------------------------
+WHAT THE NUMBERS MEAN (say this in the demo)
+------------------------------------------------------------------
+- Image only = real result on photos the model never saw.
+- Image + environment = SIMULATED: photo dates were assigned using published weather-disease rules plus an ASSUMED
+  rule (no published source) that Yellow Leaf follows dry spells. The gain holds only if those rules are true
+  (at half rule strength the gain is +0.3; with the photos' real dates image + environment is worse).
+- Testing it for real needs photos with real dates across seasons and places (planned Rahuri data).
+
+
+------------------------------------------------------------------
+EXCEL: METADATA OF ALL IMAGES + NASA POWER WEATHER
+------------------------------------------------------------------
+    .venv\Scripts\python.exe -I src\make_metadata_xlsx.py
+        -> ..\training_images_metadata.xlsx
+           (needs openpyxl:  .venv\Scripts\python.exe -m pip install openpyxl)
+
+
+------------------------------------------------------------------
+LIVE PROOF FOR THE PROFESSOR: 7 image models, DenseNet-121 best
+------------------------------------------------------------------
+Run in a terminal in front of the professor (from the jujube-demo folder):
+
+    cd <project folder>
+
+Quick version - seed 0, about 25 seconds:
+    .venv\Scripts\python.exe -I src\live_benchmark_check.py
+
+Full version - all 3 seeds plus DenseNet's training log, about 1-2 minutes:
+    .venv\Scripts\python.exe -I src\live_benchmark_check.py --seeds 0 1 2 --show-log
+
+What it shows:
+  1. the saved benchmark table (7 models x 3 seeds, DenseNet-121 rank 1)
+  2. the 12 trained model files on disk with their dates
+  3. LIVE re-test: loads each saved CNN model, runs it on the real test images, prints accuracy / F1 and
+     "MATCH" when the live number equals the one saved during training
+  4. (--show-log) DenseNet-121's epoch-by-epoch training log
+
+PDF report of the same benchmark (to send or show):
+    ..\Model_Benchmark_Evidence.pdf
+    rebuild it with:  .venv\Scripts\python.exe -I src\make_benchmark_evidence.py

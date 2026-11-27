@@ -1,0 +1,12 @@
+[densenet121_seed0_plusdhaka] +1168 extra TRAIN images: {'Healthy': 436, 'Yellow Leaf': 355, 'Anthracnose': 236, 'Powdery Mildew': 111, 'Insect Damage': 30}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[densenet121_seed0_plusdhaka] ep01 loss 0.8422 val F1 0.7769 acc 0.8039 (268s)
+[densenet121_seed0_plusdhaka] ep02 loss 0.6614 val F1 0.7941 acc 0.8039 (263s)
+[densenet121_seed0_plusdhaka] ep03 loss 0.6618 val F1 0.7928 acc 0.8105 (492s)
+[densenet121_seed0_plusdhaka] ep04 loss 0.6324 val F1 0.7973 acc 0.8235 (825s)
+[densenet121_seed0_plusdhaka] ep05 loss 0.5434 val F1 0.7684 acc 0.7908 (932s)
+[densenet121_seed0_plusdhaka] ep06 loss 0.5213 val F1 0.7767 acc 0.8039 (714s)
+[densenet121_seed0_plusdhaka] ep07 loss 0.4775 val F1 0.7804 acc 0.8105 (505s)
+[densenet121_seed0_plusdhaka] ep08 loss 0.4134 val F1 0.7373 acc 0.7647 (472s)
+[densenet121_seed0_plusdhaka] early stop at epoch 8
+[densenet121_seed0_plusdhaka] done: best val F1 0.7973 @ep4, 75.0 min

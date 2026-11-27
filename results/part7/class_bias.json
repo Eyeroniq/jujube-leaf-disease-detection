@@ -1,0 +1,23 @@
+{
+  "seed0": {
+    "Anthracnose": -0.2,
+    "Healthy": 0.0,
+    "Insect Damage": -1.5,
+    "Powdery Mildew": -0.2,
+    "Yellow Leaf": 0.2
+  },
+  "seed1": {
+    "Anthracnose": 0.5,
+    "Healthy": 0.0,
+    "Insect Damage": 0.0,
+    "Powdery Mildew": 0.0,
+    "Yellow Leaf": 0.4
+  },
+  "seed2": {
+    "Anthracnose": -0.2,
+    "Healthy": 0.0,
+    "Insect Damage": 0.0,
+    "Powdery Mildew": -0.1,
+    "Yellow Leaf": 0.2
+  }
+}

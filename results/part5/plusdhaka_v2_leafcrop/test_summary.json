@@ -1,0 +1,30 @@
+{
+  "model": "densenet121_plusdhaka_v2",
+  "variant": "plusdhaka_v2_leafcrop",
+  "calibration": {
+    "temperature": 1.1851656136851614,
+    "tau": 0.47048890590667725,
+    "rule": "from this run's seed-0 VAL logits"
+  },
+  "all": {
+    "n": 39,
+    "accuracy": 0.8717948717948718,
+    "accepted_n": 37,
+    "accuracy_on_accepted": 0.8648648648648649,
+    "recall_Anthracnose": 0.6666666666666666,
+    "recall_Powdery Mildew": 1.0,
+    "recall_Healthy": 1.0
+  },
+  "without_overlap_flagged": {
+    "n": 26,
+    "accuracy": 0.8076923076923077,
+    "accepted_n": 25,
+    "accuracy_on_accepted": 0.8,
+    "recall_Anthracnose": 0.6428571428571429,
+    "recall_Powdery Mildew": 1.0,
+    "recall_Healthy": 1.0
+  },
+  "n_overlap_flagged": 13,
+  "overlap_rule": "cosine >= 0.95 or pHash hamming <= 10 vs any training image",
+  "source": "Mendeley Data 58py9f3nsy v1, CC BY 4.0"
+}

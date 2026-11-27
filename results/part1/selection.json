@@ -1,0 +1,82 @@
+{
+  "selected_model": "densenet121",
+  "selection_rule": "best mean VAL macro-F1; ties within 0.005 broken by CPU latency",
+  "val_ranking": [
+    {
+      "model": "densenet121",
+      "macro_f1_mean": 0.8549226824772216,
+      "macro_f1_sd": 0.0077790527609634865,
+      "cpu_latency_ms": 37.968550001096446
+    },
+    {
+      "model": "resnet50",
+      "macro_f1_mean": 0.8247359603310619,
+      "macro_f1_sd": 0.032376247975396254,
+      "cpu_latency_ms": 36.35695000048145
+    },
+    {
+      "model": "efficientnet_b0",
+      "macro_f1_mean": 0.8142958289113938,
+      "macro_f1_sd": 0.028684740386186548,
+      "cpu_latency_ms": 13.779450000583893
+    },
+    {
+      "model": "clip_b32_linear",
+      "macro_f1_mean": 0.8031426652062215,
+      "macro_f1_sd": 0.01969148466112728,
+      "cpu_latency_ms": 37.14699999909499
+    },
+    {
+      "model": "vit_b16_frozen_lr",
+      "macro_f1_mean": 0.7935382050878353,
+      "macro_f1_sd": 0.017463273841079485,
+      "cpu_latency_ms": 123.84184999973513
+    },
+    {
+      "model": "mobilenetv3_large",
+      "macro_f1_mean": 0.7856192087651767,
+      "macro_f1_sd": 0.011120485180454175,
+      "cpu_latency_ms": 9.746549996634712
+    },
+    {
+      "model": "clip_b32_zeroshot",
+      "macro_f1_mean": 0.2608309616023982,
+      "macro_f1_sd": 0.01565098777012858,
+      "cpu_latency_ms": 37.70109999459237
+    }
+  ],
+  "tied_candidates": [
+    "densenet121"
+  ],
+  "selected_test": {
+    "acc_mean": 0.8673391812865497,
+    "acc_sd": 0.01900015659274647,
+    "macro_precision_mean": 0.8789007900787217,
+    "macro_precision_sd": 0.035877239805978206,
+    "macro_recall_mean": 0.8503462883173029,
+    "macro_recall_sd": 0.002873536945020634,
+    "macro_f1_mean": 0.8553744863638079,
+    "macro_f1_sd": 0.014712730870705458,
+    "macro_auc_ovr_mean": 0.9749176994498358,
+    "macro_auc_ovr_sd": 0.007393292140627843,
+    "f1_Anthracnose_mean": 0.8036567321919256,
+    "f1_Anthracnose_sd": 0.010780024121073532,
+    "f1_Healthy_mean": 0.9832391713747647,
+    "f1_Healthy_sd": 0.01666746463026402,
+    "f1_Insect Damage_mean": 0.8818713450292398,
+    "f1_Insect Damage_sd": 0.07167978220371722,
+    "f1_Powdery Mildew_mean": 0.7478799300040383,
+    "f1_Powdery Mildew_sd": 0.0817616914985456,
+    "f1_Yellow Leaf_mean": 0.8602252532190713,
+    "f1_Yellow Leaf_sd": 0.06593461626145518
+  },
+  "calibration_mean": {
+    "seed": 1.0,
+    "temperature": 0.9684145132686987,
+    "test_ece_before": 0.052423183590348,
+    "test_ece_after": 0.05780180322235088,
+    "val_ece_before": 0.0557821974428254,
+    "val_ece_after": 0.053381103559715065
+  },
+  "gradcam": "results\\part1\\figures\\gradcam_densenet121_seed0.png"
+}

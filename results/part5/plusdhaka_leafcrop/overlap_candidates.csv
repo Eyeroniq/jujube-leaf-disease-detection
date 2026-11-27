@@ -1,0 +1,15 @@
+test_file,nearest_train_by_feature,cosine,nearest_train_by_phash,hamming,train_class
+anthracnose/anthracnose_10.jpg,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/64.jpg,0.9503606557846069,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/84.jpg,14,Anthracnose
+anthracnose/anthracnose_11.jpg,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/275.jpg,0.9474016427993774,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/103.jpg,10,Anthracnose
+healthy/healthy_02.jpg,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/205.jpg,0.9687914252281189,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/251.jpg,12,Healthy
+healthy/healthy_03.jpg,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/265.jpg,0.9620600938796997,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/243.jpg,10,Healthy
+healthy/healthy_05.jpg,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/266.jpg,0.9626057147979736,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/149.jpg,12,Healthy
+healthy/healthy_07.jpg,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/265.jpg,0.9550945162773132,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/265.jpg,14,Healthy
+healthy/healthy_10.jpg,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/265.jpg,0.9667114019393921,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/226.jpg,12,Healthy
+healthy/healthy_11.jpg,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/265.jpg,0.9565792083740234,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/226.jpg,14,Healthy
+healthy/healthy_12.jpg,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/265.jpg,0.9731132984161377,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/15.jpg,16,Healthy
+healthy/healthy_13.jpg,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/265.jpg,0.9588400721549988,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/137.jpg,12,Healthy
+healthy/healthy_14.jpg,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/265.jpg,0.9609172940254211,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/150.jpg,12,Healthy
+healthy/healthy_15.jpg,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/188.jpg,0.9549988508224487,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/26.jpg,10,Healthy
+powdery_mildew/powdery_mildew_05.jpg,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/76.jpg,0.9292427897453308,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/226.jpg,10,Powdery Mildew
+powdery_mildew/powdery_mildew_07.jpg,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/31.jpg,0.9321078062057495,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/272.jpg,10,Anthracnose

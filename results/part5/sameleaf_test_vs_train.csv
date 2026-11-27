@@ -1,0 +1,46 @@
+file,inliers,match,split_seed0,cos
+anthracnose/anthracnose_01.jpg,487,Anthracnose/237.jpg,train,0.9386683106422424
+anthracnose/anthracnose_02.jpg,503,Anthracnose/50.jpg,train,0.9725798964500427
+anthracnose/anthracnose_03.jpg,5,Anthracnose/153.jpg,train,0.9183281064033508
+anthracnose/anthracnose_04.jpg,469,Anthracnose/233.jpg,train,0.952146589756012
+anthracnose/anthracnose_05.jpg,4,Anthracnose/173.jpg,train,0.9102491140365601
+anthracnose/anthracnose_06.jpg,8,Anthracnose/251.jpg,train,0.8938393592834473
+anthracnose/anthracnose_07.jpg,9,Anthracnose/228.jpg,test,0.9295872449874878
+anthracnose/anthracnose_08.jpg,3,Anthracnose/64.jpg,val,0.8791663646697998
+anthracnose/anthracnose_09.jpg,5,Anthracnose/55.jpg,train,0.9191099405288696
+anthracnose/anthracnose_10.jpg,5,Anthracnose/272.jpg,train,0.8562477827072144
+anthracnose/anthracnose_11.jpg,4,Anthracnose/55.jpg,train,0.9166983366012573
+anthracnose/anthracnose_12.jpg,0,Anthracnose/94.jpg,train,0.9306910634040833
+anthracnose/anthracnose_13.jpg,4,Anthracnose/50.jpg,train,0.9320975542068481
+anthracnose/anthracnose_14.jpg,3,Anthracnose/263.jpg,train,0.8717227578163147
+anthracnose/anthracnose_15.jpg,544,Anthracnose/103.jpg,val,0.9789308905601501
+powdery_mildew/powdery_mildew_01.jpg,463,Powdery Mildew/76.jpg,train,0.9264549016952515
+powdery_mildew/powdery_mildew_02.jpg,210,Powdery Mildew/56.jpg,train,0.7948441505432129
+powdery_mildew/powdery_mildew_03.jpg,13,Anthracnose/4.jpg,val,0.8602602481842041
+powdery_mildew/powdery_mildew_04.jpg,4,Insect Damage/154.jpg,train,0.8582478761672974
+powdery_mildew/powdery_mildew_05.jpg,302,Powdery Mildew/5.jpg,test,0.8928488492965698
+powdery_mildew/powdery_mildew_06.jpg,327,Powdery Mildew/289.jpg,val,0.8975893259048462
+powdery_mildew/powdery_mildew_07.jpg,210,Powdery Mildew/137.jpg,train,0.8741022348403931
+powdery_mildew/powdery_mildew_08.jpg,170,Powdery Mildew/104.jpg,test,0.9007634520530701
+powdery_mildew/powdery_mildew_09.jpg,242,Powdery Mildew/185.jpg,train,0.86742103099823
+powdery_mildew/powdery_mildew_10.jpg,248,Powdery Mildew/219.jpg,val,0.9028356671333313
+powdery_mildew/powdery_mildew_11.jpg,39,Anthracnose/251.jpg,train,0.8168079853057861
+powdery_mildew/powdery_mildew_12.jpg,14,Insect Damage/38.jpg,test,0.8052825331687927
+powdery_mildew/powdery_mildew_13.jpg,5,Anthracnose/80.jpg,train,0.8694928884506226
+powdery_mildew/powdery_mildew_14.jpg,3,Insect Damage/86.jpg,train,0.8887729048728943
+powdery_mildew/powdery_mildew_15.jpg,7,Anthracnose/251.jpg,train,0.8971161842346191
+healthy/healthy_01.jpg,8,Healthy/299.jpg,val,0.9250466823577881
+healthy/healthy_02.jpg,5,Healthy/75.jpg,train,0.8700351715087891
+healthy/healthy_03.jpg,5,Healthy/75.jpg,train,0.8973935842514038
+healthy/healthy_04.jpg,3,Healthy/75.jpg,train,0.9289819002151489
+healthy/healthy_05.jpg,6,Healthy/299.jpg,val,0.8858368396759033
+healthy/healthy_06.jpg,3,Healthy/166.jpg,train,0.8158987164497375
+healthy/healthy_07.jpg,5,Healthy/216.jpg,val,0.903456449508667
+healthy/healthy_08.jpg,5,Healthy/299.jpg,val,0.8586201071739197
+healthy/healthy_09.jpg,413,Healthy/14.jpg,train,0.9755721092224121
+healthy/healthy_10.jpg,8,Healthy/166.jpg,train,0.9003472328186035
+healthy/healthy_11.jpg,4,Healthy/286.jpg,train,0.9128698110580444
+healthy/healthy_12.jpg,8,Healthy/299.jpg,val,0.8694171905517578
+healthy/healthy_13.jpg,5,Anthracnose/32.jpg,train,0.8158019781112671
+healthy/healthy_14.jpg,4,Healthy/221.jpg,val,0.894348680973053
+healthy/healthy_15.jpg,7,Insect Damage/75.jpg,test,0.8527075052261353

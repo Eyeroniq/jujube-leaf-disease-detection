@@ -1,0 +1,4 @@
+test_file,nearest_train_by_feature,cosine,nearest_train_by_phash,hamming,train_class
+anthracnose/anthracnose_10.jpg,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/279.jpg,0.9102023839950562,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/265.jpg,8,Anthracnose
+healthy/healthy_04.jpg,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/269.jpg,0.953461766242981,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/231.jpg,14,Healthy
+healthy/healthy_11.jpg,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/269.jpg,0.9588498473167419,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/166.jpg,18,Healthy

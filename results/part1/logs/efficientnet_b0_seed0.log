@@ -1,0 +1,13 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[efficientnet_b0_seed0] ep01 loss 1.7093 val F1 0.6533 acc 0.6797 (57s)
+[efficientnet_b0_seed0] ep02 loss 0.8862 val F1 0.6735 acc 0.7386 (56s)
+[efficientnet_b0_seed0] ep03 loss 0.6877 val F1 0.6627 acc 0.7059 (56s)
+[efficientnet_b0_seed0] ep04 loss 0.5191 val F1 0.6986 acc 0.7516 (55s)
+[efficientnet_b0_seed0] ep05 loss 0.4107 val F1 0.7527 acc 0.7712 (55s)
+[efficientnet_b0_seed0] ep06 loss 0.3015 val F1 0.7895 acc 0.8039 (58s)
+[efficientnet_b0_seed0] ep07 loss 0.2726 val F1 0.7218 acc 0.7451 (57s)
+[efficientnet_b0_seed0] ep08 loss 0.2453 val F1 0.7203 acc 0.7451 (56s)
+[efficientnet_b0_seed0] ep09 loss 0.2356 val F1 0.7825 acc 0.7974 (56s)
+[efficientnet_b0_seed0] ep10 loss 0.2067 val F1 0.7577 acc 0.7843 (56s)
+[efficientnet_b0_seed0] early stop at epoch 10
+[efficientnet_b0_seed0] done: best val F1 0.7895 @ep6, 9.5 min

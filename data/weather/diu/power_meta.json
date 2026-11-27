@@ -1,0 +1,15 @@
+{
+  "latitude": 23.88,
+  "longitude": 90.32,
+  "site": "diu",
+  "site_note": "Daffodil International University Agriculture Field Lab, Daffodil Smart City, Ashulia/Birulia, Savar, Dhaka (approx. 23.877 N, 90.321 E; image collection site per dataset method text)",
+  "daily_params": "T2M_MAX,T2M_MIN,T2M,RH2M,PRECTOTCORR,WS2M,ALLSKY_SFC_SW_DWN,ALLSKY_KT",
+  "hourly_params": "RH2M,T2M",
+  "community": "AG",
+  "hourly_time_standard": "LST",
+  "period": "2015-01-01..2025-12-31",
+  "accessed": "2026-11-26",
+  "acknowledgement": "The data was obtained from the National Aeronautics and Space Administration (NASA) Langley Research Center (LaRC) Prediction of Worldwide Energy Resource (POWER) Project funded through the NASA Earth Science Division.",
+  "citation_daily": "POWER Daily API, accessed 2026-11-26",
+  "citation_hourly": "POWER Hourly API, accessed 2026-11-26"
+}

@@ -1,0 +1,17 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[mobilenetv3_large_seed0] ep01 loss 1.7474 val F1 0.6507 acc 0.6797 (33s)
+[mobilenetv3_large_seed0] ep02 loss 0.7184 val F1 0.7061 acc 0.7255 (33s)
+[mobilenetv3_large_seed0] ep03 loss 0.6794 val F1 0.6768 acc 0.6993 (37s)
+[mobilenetv3_large_seed0] ep04 loss 0.4932 val F1 0.7011 acc 0.7255 (58s)
+[mobilenetv3_large_seed0] ep05 loss 0.3856 val F1 0.7477 acc 0.7712 (55s)
+[mobilenetv3_large_seed0] ep06 loss 0.2987 val F1 0.7101 acc 0.7320 (57s)
+[mobilenetv3_large_seed0] ep07 loss 0.2534 val F1 0.7392 acc 0.7516 (57s)
+[mobilenetv3_large_seed0] ep08 loss 0.1976 val F1 0.7507 acc 0.7647 (36s)
+[mobilenetv3_large_seed0] ep09 loss 0.1958 val F1 0.7671 acc 0.7843 (40s)
+[mobilenetv3_large_seed0] ep10 loss 0.2117 val F1 0.7918 acc 0.7974 (54s)
+[mobilenetv3_large_seed0] ep11 loss 0.1877 val F1 0.7920 acc 0.7974 (35s)
+[mobilenetv3_large_seed0] ep12 loss 0.1417 val F1 0.7897 acc 0.7974 (33s)
+[mobilenetv3_large_seed0] ep13 loss 0.1443 val F1 0.7963 acc 0.8039 (34s)
+[mobilenetv3_large_seed0] ep14 loss 0.1202 val F1 0.7941 acc 0.7974 (33s)
+[mobilenetv3_large_seed0] ep15 loss 0.1400 val F1 0.7863 acc 0.7908 (32s)
+[mobilenetv3_large_seed0] done: best val F1 0.7963 @ep13, 10.5 min

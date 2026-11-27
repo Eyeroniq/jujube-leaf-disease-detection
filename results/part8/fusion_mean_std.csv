@@ -1,0 +1,15 @@
+,,acc,acc,macro_f1,macro_f1
+,,mean,std,mean,std
+test,input,,,,
+new39,image only,0.778,0.082,0.833,0.073
+new39,image + weather text (SIMULATED-trained),0.385,0.0,0.33,0.006
+new39,image + literature weather risk,0.701,0.059,0.752,0.075
+new39,weather text alone (3 classes),0.385,0.0,0.185,0.0
+new39,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",0.59,0.026,0.546,0.01
+new39,"image + weather text (Oct-Dec 2025 dates, uniform)",0.231,0.026,0.245,0.012
+old45,image only,0.896,0.071,0.934,0.05
+old45,image + weather text (SIMULATED-trained),0.333,0.0,0.33,0.006
+old45,image + literature weather risk,0.807,0.046,0.879,0.037
+old45,weather text alone (3 classes),0.333,0.0,0.167,0.0
+old45,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",0.644,0.022,0.568,0.006
+old45,"image + weather text (Oct-Dec 2025 dates, uniform)",0.311,0.022,0.231,0.009

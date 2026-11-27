@@ -1,0 +1,29 @@
+# Python / environment
+.venv/
+__pycache__/
+*.pyc
+
+# Editor / tool settings
+.claude/
+.vscode/
+.idea/
+
+# Raw and large datasets (download from Mendeley; see CITATIONS.md and README.md)
+data/raw/
+data/external/
+data/farm/
+data/clean/dhaka_crops/
+data/test_old45/**/*.jpg
+data/test_old45/*.jpg
+
+# Model checkpoints: only the app's model is kept
+results/part1/checkpoints/*
+!results/part1/checkpoints/densenet121_seed1_plusdhaka_v2.pt
+
+# Cached features (re-created by the scripts)
+results/part1/features/
+results/part2/features/
+
+# OneDrive conflict copies and Office lock files
+*-LAPTOP-*.*
+~$*

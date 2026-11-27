@@ -1,0 +1,11 @@
+ViT features (1004, 768) (285s)
+CLIP features (1004, 512) (130s)
+vit_b16_frozen_lr seed0: C=0.01 val F1 0.8064
+clip_b32_linear seed0: C=0.01 val F1 0.7813
+clip_b32_zeroshot seed0: val F1 0.2431
+vit_b16_frozen_lr seed1: C=0.01 val F1 0.7737
+clip_b32_linear seed1: C=1.0 val F1 0.8196
+clip_b32_zeroshot seed1: val F1 0.2727
+vit_b16_frozen_lr seed2: C=0.01 val F1 0.8005
+clip_b32_linear seed2: C=0.01 val F1 0.8085
+clip_b32_zeroshot seed2: val F1 0.2667

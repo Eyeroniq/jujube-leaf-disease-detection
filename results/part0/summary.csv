@@ -1,0 +1,7 @@
+class,images_before,excluded,images_after,exact_dup_images,in_near_dup_group,groups
+Anthracnose,246,0,246,0,4,244
+Healthy,203,1,202,0,2,202
+Insect Damage,185,3,182,0,2,184
+Powdery Mildew,75,1,74,0,0,75
+Yellow Leaf,300,0,300,0,2,299
+TOTAL,1009,5,1004,0,10,1004

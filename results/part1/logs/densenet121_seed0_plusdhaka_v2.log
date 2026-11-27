@@ -1,0 +1,16 @@
+[densenet121_seed0_plusdhaka_v2] +993 extra TRAIN images: {'Healthy': 371, 'Yellow Leaf': 302, 'Anthracnose': 201, 'Powdery Mildew': 94, 'Insect Damage': 25}
+[densenet121_seed0_plusdhaka_v2] +175 extra XVAL images: {'Healthy': 65, 'Yellow Leaf': 53, 'Anthracnose': 35, 'Powdery Mildew': 17, 'Insect Damage': 5}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[densenet121_seed0_plusdhaka_v2] ep01 loss 0.9159 val F1 0.5558 acc 0.6144 | dhaka-val F1 0.4643 | score 0.5100 (738s)
+[densenet121_seed0_plusdhaka_v2] ep02 loss 0.6955 val F1 0.7176 acc 0.7386 | dhaka-val F1 0.5986 | score 0.6581 (829s)
+[densenet121_seed0_plusdhaka_v2] ep03 loss 0.6404 val F1 0.7600 acc 0.7974 | dhaka-val F1 0.6521 | score 0.7061 (719s)
+[densenet121_seed0_plusdhaka_v2] ep04 loss 0.5701 val F1 0.7597 acc 0.7908 | dhaka-val F1 0.6224 | score 0.6910 (709s)
+[densenet121_seed0_plusdhaka_v2] ep05 loss 0.5619 val F1 0.8184 acc 0.8366 | dhaka-val F1 0.6644 | score 0.7414 (399s)
+[densenet121_seed0_plusdhaka_v2] ep06 loss 0.5016 val F1 0.7921 acc 0.8105 | dhaka-val F1 0.6496 | score 0.7209 (241s)
+[densenet121_seed0_plusdhaka_v2] ep07 loss 0.4824 val F1 0.7683 acc 0.7974 | dhaka-val F1 0.6172 | score 0.6927 (242s)
+[densenet121_seed0_plusdhaka_v2] ep08 loss 0.4216 val F1 0.7837 acc 0.8235 | dhaka-val F1 0.6164 | score 0.7000 (240s)
+[densenet121_seed0_plusdhaka_v2] ep09 loss 0.3619 val F1 0.7855 acc 0.8105 | dhaka-val F1 0.6232 | score 0.7043 (242s)
+[densenet121_seed0_plusdhaka_v2] ep10 loss 0.3136 val F1 0.8173 acc 0.8301 | dhaka-val F1 0.6006 | score 0.7090 (242s)
+[densenet121_seed0_plusdhaka_v2] ep11 loss 0.2717 val F1 0.7817 acc 0.8170 | dhaka-val F1 0.6493 | score 0.7155 (242s)
+[densenet121_seed0_plusdhaka_v2] early stop at epoch 11
+[densenet121_seed0_plusdhaka_v2] done: best val F1 0.7414 @ep5, 80.9 min

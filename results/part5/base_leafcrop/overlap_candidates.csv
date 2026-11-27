@@ -1,0 +1,7 @@
+test_file,nearest_train_by_feature,cosine,nearest_train_by_phash,hamming,train_class
+anthracnose/anthracnose_06.jpg,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/84.jpg,0.9572481513023376,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/265.jpg,16,Anthracnose
+anthracnose/anthracnose_11.jpg,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/108.jpg,0.9458692669868469,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/103.jpg,10,Anthracnose
+healthy/healthy_03.jpg,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/180.jpg,0.9419674277305603,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/243.jpg,10,Healthy
+healthy/healthy_15.jpg,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/14.jpg,0.9429018497467041,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/26.jpg,10,Healthy
+powdery_mildew/powdery_mildew_05.jpg,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/80.jpg,0.8220635652542114,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/226.jpg,10,Anthracnose
+powdery_mildew/powdery_mildew_07.jpg,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/151.jpg,0.8755828142166138,data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/272.jpg,10,Anthracnose

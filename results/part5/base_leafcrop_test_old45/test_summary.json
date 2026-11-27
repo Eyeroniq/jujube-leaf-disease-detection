@@ -1,0 +1,33 @@
+{
+  "model": "densenet121",
+  "variant": "base_leafcrop_test_old45",
+  "calibration": {
+    "model": "densenet121",
+    "temperature": 0.9978305948095815,
+    "tau": 0.5171218514442444,
+    "val_kept": 0.9477124183006536,
+    "test_kept_in_distribution": 0.9533333333333334,
+    "rule": "tau = 5th percentile of temperature-scaled max softmax on the seed-0 VAL split"
+  },
+  "all": {
+    "n": 45,
+    "accuracy": 0.6888888888888889,
+    "accepted_n": 44,
+    "accuracy_on_accepted": 0.7045454545454546,
+    "recall_Anthracnose": 1.0,
+    "recall_Powdery Mildew": 0.3333333333333333,
+    "recall_Healthy": 0.7333333333333333
+  },
+  "without_overlap_flagged": {
+    "n": 27,
+    "accuracy": 0.5555555555555556,
+    "accepted_n": 26,
+    "accuracy_on_accepted": 0.5769230769230769,
+    "recall_Anthracnose": 1.0,
+    "recall_Powdery Mildew": 0.2727272727272727,
+    "recall_Healthy": 0.6363636363636364
+  },
+  "n_overlap_flagged": 18,
+  "overlap_rule": "cosine >= 0.95 or pHash hamming <= 10 vs any training image",
+  "source": "Mendeley Data 58py9f3nsy v1, CC BY 4.0"
+}

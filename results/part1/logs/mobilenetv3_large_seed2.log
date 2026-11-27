@@ -1,0 +1,14 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[mobilenetv3_large_seed2] ep01 loss 1.8395 val F1 0.7090 acc 0.7434 (29s)
+[mobilenetv3_large_seed2] ep02 loss 0.8174 val F1 0.7256 acc 0.7434 (28s)
+[mobilenetv3_large_seed2] ep03 loss 0.6327 val F1 0.7076 acc 0.7237 (28s)
+[mobilenetv3_large_seed2] ep04 loss 0.5646 val F1 0.6761 acc 0.7171 (28s)
+[mobilenetv3_large_seed2] ep05 loss 0.4344 val F1 0.7696 acc 0.7895 (28s)
+[mobilenetv3_large_seed2] ep06 loss 0.2745 val F1 0.7399 acc 0.7895 (28s)
+[mobilenetv3_large_seed2] ep07 loss 0.2758 val F1 0.7741 acc 0.8289 (28s)
+[mobilenetv3_large_seed2] ep08 loss 0.2309 val F1 0.7598 acc 0.8158 (28s)
+[mobilenetv3_large_seed2] ep09 loss 0.2102 val F1 0.7537 acc 0.8026 (28s)
+[mobilenetv3_large_seed2] ep10 loss 0.2122 val F1 0.7699 acc 0.8224 (28s)
+[mobilenetv3_large_seed2] ep11 loss 0.2233 val F1 0.7572 acc 0.7961 (28s)
+[mobilenetv3_large_seed2] early stop at epoch 11
+[mobilenetv3_large_seed2] done: best val F1 0.7741 @ep7, 5.2 min

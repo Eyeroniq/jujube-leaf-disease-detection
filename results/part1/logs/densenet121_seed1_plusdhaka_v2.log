@@ -1,0 +1,18 @@
+[densenet121_seed1_plusdhaka_v2] +993 extra TRAIN images: {'Healthy': 370, 'Yellow Leaf': 302, 'Anthracnose': 201, 'Powdery Mildew': 94, 'Insect Damage': 26}
+[densenet121_seed1_plusdhaka_v2] +175 extra XVAL images: {'Healthy': 66, 'Yellow Leaf': 53, 'Anthracnose': 35, 'Powdery Mildew': 17, 'Insect Damage': 4}
+[densenet121_seed1_plusdhaka_v2] ep01 loss 0.9113 val F1 0.6677 acc 0.7667 | dhaka-val F1 0.6150 | score 0.6413 (331s)
+[densenet121_seed1_plusdhaka_v2] ep02 loss 0.7250 val F1 0.7449 acc 0.7600 | dhaka-val F1 0.7080 | score 0.7264 (286s)
+[densenet121_seed1_plusdhaka_v2] ep03 loss 0.6069 val F1 0.7507 acc 0.7733 | dhaka-val F1 0.6695 | score 0.7101 (252s)
+[densenet121_seed1_plusdhaka_v2] ep04 loss 0.6027 val F1 0.8047 acc 0.8333 | dhaka-val F1 0.6765 | score 0.7406 (247s)
+[densenet121_seed1_plusdhaka_v2] ep05 loss 0.5786 val F1 0.7782 acc 0.8067 | dhaka-val F1 0.7243 | score 0.7512 (245s)
+[densenet121_seed1_plusdhaka_v2] ep06 loss 0.4952 val F1 0.8076 acc 0.8267 | dhaka-val F1 0.7354 | score 0.7715 (246s)
+[densenet121_seed1_plusdhaka_v2] ep07 loss 0.4595 val F1 0.7578 acc 0.7800 | dhaka-val F1 0.6592 | score 0.7085 (243s)
+[densenet121_seed1_plusdhaka_v2] ep08 loss 0.4363 val F1 0.7424 acc 0.7600 | dhaka-val F1 0.6063 | score 0.6744 (246s)
+[densenet121_seed1_plusdhaka_v2] ep09 loss 0.3634 val F1 0.7935 acc 0.8067 | dhaka-val F1 0.6942 | score 0.7439 (245s)
+[densenet121_seed1_plusdhaka_v2] ep10 loss 0.3636 val F1 0.8455 acc 0.8600 | dhaka-val F1 0.7079 | score 0.7767 (245s)
+[densenet121_seed1_plusdhaka_v2] ep11 loss 0.2940 val F1 0.7994 acc 0.8200 | dhaka-val F1 0.6854 | score 0.7424 (246s)
+[densenet121_seed1_plusdhaka_v2] ep12 loss 0.2714 val F1 0.8082 acc 0.8267 | dhaka-val F1 0.6871 | score 0.7476 (247s)
+[densenet121_seed1_plusdhaka_v2] ep13 loss 0.2447 val F1 0.8199 acc 0.8333 | dhaka-val F1 0.7017 | score 0.7608 (244s)
+[densenet121_seed1_plusdhaka_v2] ep14 loss 0.2427 val F1 0.8535 acc 0.8667 | dhaka-val F1 0.7259 | score 0.7897 (249s)
+[densenet121_seed1_plusdhaka_v2] ep15 loss 0.2402 val F1 0.8233 acc 0.8400 | dhaka-val F1 0.7030 | score 0.7632 (246s)
+[densenet121_seed1_plusdhaka_v2] done: best val F1 0.7897 @ep14, 63.9 min

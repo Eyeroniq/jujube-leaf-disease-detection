@@ -1,0 +1,20 @@
+image features (522, 1024) from densenet121.tv_in1k (ImageNet weights, frozen)
+image C per fold: [0.01, 0.001, 1.0, 1.0, 0.1]
+text embeddings: 1204
+[   15s] B_symptom_text_LEAK: image 0.921, text_clip 1.000, late_clip 1.000, early_lr_clip 1.000, early_mlp_clip 1.000
+[   40s] A_diu_alpha0.00: image 0.921, text_clip 0.328, text_num 0.312, late_clip 0.892, late_num 0.923, early_lr_clip 0.923, early_lr_num 0.921, early_mlp_clip 0.922, early_mlp_num 0.931, kprior 0.883, rule_only 0.326
+[   65s] C_diu_alpha0.25_SIMULATED: image 0.921, text_clip 0.359, text_num 0.396, late_clip 0.889, late_num 0.926, early_lr_clip 0.926, early_lr_num 0.924, early_mlp_clip 0.923, early_mlp_num 0.931, kprior 0.895, rule_only 0.431
+[   90s] C_diu_alpha0.50_SIMULATED: image 0.921, text_clip 0.434, text_num 0.492, late_clip 0.883, late_num 0.924, early_lr_clip 0.921, early_lr_num 0.923, early_mlp_clip 0.919, early_mlp_num 0.932, kprior 0.904, rule_only 0.532
+[  115s] C_diu_alpha0.75_SIMULATED: image 0.921, text_clip 0.530, text_num 0.593, late_clip 0.888, late_num 0.931, early_lr_clip 0.933, early_lr_num 0.924, early_mlp_clip 0.931, early_mlp_num 0.931, kprior 0.913, rule_only 0.614
+[  139s] C_diu_alpha1.00_SIMULATED: image 0.921, text_clip 0.681, text_num 0.701, late_clip 0.901, late_num 0.930, early_lr_clip 0.937, early_lr_num 0.925, early_mlp_clip 0.937, early_mlp_num 0.932, kprior 0.931, rule_only 0.721
+[  165s] A_rahuri_alpha0.00: image 0.921, text_clip 0.332, text_num 0.316, late_clip 0.890, late_num 0.923, early_lr_clip 0.918, early_lr_num 0.918, early_mlp_clip 0.919, early_mlp_num 0.927, kprior 0.819, rule_only 0.306
+[  190s] C_rahuri_alpha0.25_SIMULATED: image 0.921, text_clip 0.360, text_num 0.373, late_clip 0.890, late_num 0.922, early_lr_clip 0.922, early_lr_num 0.921, early_mlp_clip 0.923, early_mlp_num 0.929, kprior 0.848, rule_only 0.402
+[  216s] C_rahuri_alpha0.50_SIMULATED: image 0.921, text_clip 0.438, text_num 0.460, late_clip 0.896, late_num 0.923, early_lr_clip 0.925, early_lr_num 0.925, early_mlp_clip 0.922, early_mlp_num 0.932, kprior 0.876, rule_only 0.483
+[  240s] C_rahuri_alpha0.75_SIMULATED: image 0.921, text_clip 0.527, text_num 0.552, late_clip 0.880, late_num 0.926, early_lr_clip 0.928, early_lr_num 0.925, early_mlp_clip 0.927, early_mlp_num 0.930, kprior 0.901, rule_only 0.587
+[  266s] C_rahuri_alpha1.00_SIMULATED: image 0.921, text_clip 0.654, text_num 0.665, late_clip 0.904, late_num 0.931, early_lr_clip 0.931, early_lr_num 0.926, early_mlp_clip 0.933, early_mlp_num 0.936, kprior 0.933, rule_only 0.661
+[  291s] E_diu_alpha0.00_SIMULATED_dates: image 0.921, text_clip 0.320, text_num 0.326, late_clip 0.916, late_num 0.924, early_lr_clip 0.922, early_lr_num 0.920, early_mlp_clip 0.919, early_mlp_num 0.931, kprior 0.880, rule_only 0.286
+[  316s] E_diu_alpha0.25_SIMULATED_dates: image 0.921, text_clip 0.378, text_num 0.415, late_clip 0.917, late_num 0.929, early_lr_clip 0.927, early_lr_num 0.922, early_mlp_clip 0.930, early_mlp_num 0.934, kprior 0.899, rule_only 0.381
+[  341s] E_diu_alpha0.50_SIMULATED_dates: image 0.921, text_clip 0.466, text_num 0.509, late_clip 0.920, late_num 0.926, early_lr_clip 0.932, early_lr_num 0.924, early_mlp_clip 0.931, early_mlp_num 0.931, kprior 0.916, rule_only 0.445
+[  365s] E_diu_alpha0.75_SIMULATED_dates: image 0.921, text_clip 0.584, text_num 0.607, late_clip 0.915, late_num 0.927, early_lr_clip 0.929, early_lr_num 0.924, early_mlp_clip 0.930, early_mlp_num 0.931, kprior 0.925, rule_only 0.526
+[  389s] E_diu_alpha1.00_SIMULATED_dates: image 0.921, text_clip 0.692, text_num 0.715, late_clip 0.924, late_num 0.941, early_lr_clip 0.936, early_lr_num 0.926, early_mlp_clip 0.937, early_mlp_num 0.932, kprior 0.935, rule_only 0.596
+done in 6.5 min

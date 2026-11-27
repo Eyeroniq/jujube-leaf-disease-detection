@@ -1,0 +1,9 @@
+{
+  "suffix": "_plusdhaka_v2",
+  "seed": 1,
+  "leafcrop": true,
+  "class_bias": {},
+  "chosen_by": "highest validation selection score (mean of original-val and Dhaka-val macro-F1) among v2 seeds 0/1/2: 0.741 / 0.790 / 0.788; test sets were not used for this choice",
+  "description": "v2 model: DenseNet-121 trained on the original data + 993 Dhaka photos (seed 1), leaf cropped from the background. Independent Dhaka test (39 photos): 72% for this seed, 78% ± 8% over 3 seeds (old model 66% ± 2%).",
+  "previous_model": "delete this file to go back to the original seed-0 model"
+}

@@ -1,0 +1,31 @@
+{
+  "zip_images": 2210,
+  "readable": 2202,
+  "in_original_per_class": {
+    "Anthracnose": 206,
+    "Healthy": 144,
+    "Insect Damage": 176,
+    "Powdery Mildew": 20,
+    "Yellow Leaf": 51
+  },
+  "independent_images_per_class": {
+    "Anthracnose": 260,
+    "Healthy": 803,
+    "Insect Damage": 31,
+    "Powdery Mildew": 122,
+    "Yellow Leaf": 355
+  },
+  "independent_leaf_groups_per_class": {
+    "Anthracnose": 257,
+    "Healthy": 789,
+    "Insect Damage": 31,
+    "Powdery Mildew": 122,
+    "Yellow Leaf": 355
+  },
+  "test_candidates_per_class": {
+    "Anthracnose": 30,
+    "Healthy": 30,
+    "Powdery Mildew": 13
+  },
+  "same_leaf_rule": "SIFT+RANSAC inliers >= 12 among top-10 by feature cosine"
+}

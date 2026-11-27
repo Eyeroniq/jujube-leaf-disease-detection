@@ -1,0 +1,14 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[resnet50_seed0] ep01 loss 0.8645 val F1 0.5293 acc 0.5490 (120s)
+[resnet50_seed0] ep02 loss 0.5920 val F1 0.7577 acc 0.7647 (120s)
+[resnet50_seed0] ep03 loss 0.5088 val F1 0.7549 acc 0.8039 (119s)
+[resnet50_seed0] ep04 loss 0.4317 val F1 0.7535 acc 0.7516 (121s)
+[resnet50_seed0] ep05 loss 0.4239 val F1 0.7609 acc 0.8235 (120s)
+[resnet50_seed0] ep06 loss 0.3873 val F1 0.8145 acc 0.8235 (180s)
+[resnet50_seed0] ep07 loss 0.3279 val F1 0.8514 acc 0.8693 (113s)
+[resnet50_seed0] ep08 loss 0.2782 val F1 0.8184 acc 0.8301 (111s)
+[resnet50_seed0] ep09 loss 0.2498 val F1 0.7456 acc 0.7974 (112s)
+[resnet50_seed0] ep10 loss 0.2556 val F1 0.8449 acc 0.8497 (112s)
+[resnet50_seed0] ep11 loss 0.2419 val F1 0.8368 acc 0.8562 (108s)
+[resnet50_seed0] early stop at epoch 11
+[resnet50_seed0] done: best val F1 0.8514 @ep7, 22.5 min

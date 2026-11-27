@@ -1,0 +1,19 @@
+{
+  "test_per_class": {
+    "anthracnose": 15,
+    "healthy": 15,
+    "powdery_mildew": 9
+  },
+  "old_test_leaf_groups_excluded": 45,
+  "test_max_same_leaf_inliers_vs_training": 9,
+  "extra_train_per_class": {
+    "Healthy": 436,
+    "Yellow Leaf": 355,
+    "Anthracnose": 239,
+    "Powdery Mildew": 112,
+    "Insect Damage": 31
+  },
+  "extra_train_total": 1173,
+  "dhaka_healthy_dropped_not_green": 342,
+  "unused_crops_deleted": 17
+}

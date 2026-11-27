@@ -1,0 +1,505 @@
+test,file,input,true,pred
+new39,anthracnose/anthracnose_01.jpg,image only,Anthracnose,Anthracnose
+new39,anthracnose/anthracnose_02.jpg,image only,Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_03.jpg,image only,Anthracnose,Anthracnose
+new39,anthracnose/anthracnose_04.jpg,image only,Anthracnose,Anthracnose
+new39,anthracnose/anthracnose_05.jpg,image only,Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_06.jpg,image only,Anthracnose,Powdery Mildew
+new39,anthracnose/anthracnose_07.jpg,image only,Anthracnose,Anthracnose
+new39,anthracnose/anthracnose_08.jpg,image only,Anthracnose,Anthracnose
+new39,anthracnose/anthracnose_09.jpg,image only,Anthracnose,Anthracnose
+new39,anthracnose/anthracnose_10.jpg,image only,Anthracnose,Anthracnose
+new39,anthracnose/anthracnose_11.jpg,image only,Anthracnose,Anthracnose
+new39,anthracnose/anthracnose_12.jpg,image only,Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_13.jpg,image only,Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_14.jpg,image only,Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_15.jpg,image only,Anthracnose,Yellow Leaf
+new39,healthy/healthy_01.jpg,image only,Healthy,Healthy
+new39,healthy/healthy_02.jpg,image only,Healthy,Healthy
+new39,healthy/healthy_03.jpg,image only,Healthy,Healthy
+new39,healthy/healthy_04.jpg,image only,Healthy,Healthy
+new39,healthy/healthy_05.jpg,image only,Healthy,Healthy
+new39,healthy/healthy_06.jpg,image only,Healthy,Healthy
+new39,healthy/healthy_07.jpg,image only,Healthy,Healthy
+new39,healthy/healthy_08.jpg,image only,Healthy,Healthy
+new39,healthy/healthy_09.jpg,image only,Healthy,Healthy
+new39,healthy/healthy_10.jpg,image only,Healthy,Healthy
+new39,healthy/healthy_11.jpg,image only,Healthy,Healthy
+new39,healthy/healthy_12.jpg,image only,Healthy,Healthy
+new39,healthy/healthy_13.jpg,image only,Healthy,Healthy
+new39,healthy/healthy_14.jpg,image only,Healthy,Healthy
+new39,healthy/healthy_15.jpg,image only,Healthy,Healthy
+new39,powdery_mildew/powdery_mildew_01.jpg,image only,Powdery Mildew,Powdery Mildew
+new39,powdery_mildew/powdery_mildew_02.jpg,image only,Powdery Mildew,Powdery Mildew
+new39,powdery_mildew/powdery_mildew_03.jpg,image only,Powdery Mildew,Powdery Mildew
+new39,powdery_mildew/powdery_mildew_04.jpg,image only,Powdery Mildew,Anthracnose
+new39,powdery_mildew/powdery_mildew_05.jpg,image only,Powdery Mildew,Powdery Mildew
+new39,powdery_mildew/powdery_mildew_06.jpg,image only,Powdery Mildew,Powdery Mildew
+new39,powdery_mildew/powdery_mildew_07.jpg,image only,Powdery Mildew,Yellow Leaf
+new39,powdery_mildew/powdery_mildew_08.jpg,image only,Powdery Mildew,Insect Damage
+new39,powdery_mildew/powdery_mildew_09.jpg,image only,Powdery Mildew,Insect Damage
+new39,anthracnose/anthracnose_01.jpg,image + weather text (SIMULATED-trained),Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_02.jpg,image + weather text (SIMULATED-trained),Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_03.jpg,image + weather text (SIMULATED-trained),Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_04.jpg,image + weather text (SIMULATED-trained),Anthracnose,Healthy
+new39,anthracnose/anthracnose_05.jpg,image + weather text (SIMULATED-trained),Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_06.jpg,image + weather text (SIMULATED-trained),Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_07.jpg,image + weather text (SIMULATED-trained),Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_08.jpg,image + weather text (SIMULATED-trained),Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_09.jpg,image + weather text (SIMULATED-trained),Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_10.jpg,image + weather text (SIMULATED-trained),Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_11.jpg,image + weather text (SIMULATED-trained),Anthracnose,Insect Damage
+new39,anthracnose/anthracnose_12.jpg,image + weather text (SIMULATED-trained),Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_13.jpg,image + weather text (SIMULATED-trained),Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_14.jpg,image + weather text (SIMULATED-trained),Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_15.jpg,image + weather text (SIMULATED-trained),Anthracnose,Yellow Leaf
+new39,healthy/healthy_01.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+new39,healthy/healthy_02.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+new39,healthy/healthy_03.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+new39,healthy/healthy_04.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+new39,healthy/healthy_05.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+new39,healthy/healthy_06.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+new39,healthy/healthy_07.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+new39,healthy/healthy_08.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+new39,healthy/healthy_09.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+new39,healthy/healthy_10.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+new39,healthy/healthy_11.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+new39,healthy/healthy_12.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+new39,healthy/healthy_13.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+new39,healthy/healthy_14.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+new39,healthy/healthy_15.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+new39,powdery_mildew/powdery_mildew_01.jpg,image + weather text (SIMULATED-trained),Powdery Mildew,Yellow Leaf
+new39,powdery_mildew/powdery_mildew_02.jpg,image + weather text (SIMULATED-trained),Powdery Mildew,Yellow Leaf
+new39,powdery_mildew/powdery_mildew_03.jpg,image + weather text (SIMULATED-trained),Powdery Mildew,Insect Damage
+new39,powdery_mildew/powdery_mildew_04.jpg,image + weather text (SIMULATED-trained),Powdery Mildew,Yellow Leaf
+new39,powdery_mildew/powdery_mildew_05.jpg,image + weather text (SIMULATED-trained),Powdery Mildew,Yellow Leaf
+new39,powdery_mildew/powdery_mildew_06.jpg,image + weather text (SIMULATED-trained),Powdery Mildew,Insect Damage
+new39,powdery_mildew/powdery_mildew_07.jpg,image + weather text (SIMULATED-trained),Powdery Mildew,Yellow Leaf
+new39,powdery_mildew/powdery_mildew_08.jpg,image + weather text (SIMULATED-trained),Powdery Mildew,Insect Damage
+new39,powdery_mildew/powdery_mildew_09.jpg,image + weather text (SIMULATED-trained),Powdery Mildew,Insect Damage
+new39,anthracnose/anthracnose_01.jpg,image + literature weather risk,Anthracnose,Anthracnose
+new39,anthracnose/anthracnose_02.jpg,image + literature weather risk,Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_03.jpg,image + literature weather risk,Anthracnose,Anthracnose
+new39,anthracnose/anthracnose_04.jpg,image + literature weather risk,Anthracnose,Healthy
+new39,anthracnose/anthracnose_05.jpg,image + literature weather risk,Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_06.jpg,image + literature weather risk,Anthracnose,Anthracnose
+new39,anthracnose/anthracnose_07.jpg,image + literature weather risk,Anthracnose,Anthracnose
+new39,anthracnose/anthracnose_08.jpg,image + literature weather risk,Anthracnose,Anthracnose
+new39,anthracnose/anthracnose_09.jpg,image + literature weather risk,Anthracnose,Anthracnose
+new39,anthracnose/anthracnose_10.jpg,image + literature weather risk,Anthracnose,Anthracnose
+new39,anthracnose/anthracnose_11.jpg,image + literature weather risk,Anthracnose,Anthracnose
+new39,anthracnose/anthracnose_12.jpg,image + literature weather risk,Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_13.jpg,image + literature weather risk,Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_14.jpg,image + literature weather risk,Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_15.jpg,image + literature weather risk,Anthracnose,Yellow Leaf
+new39,healthy/healthy_01.jpg,image + literature weather risk,Healthy,Healthy
+new39,healthy/healthy_02.jpg,image + literature weather risk,Healthy,Healthy
+new39,healthy/healthy_03.jpg,image + literature weather risk,Healthy,Healthy
+new39,healthy/healthy_04.jpg,image + literature weather risk,Healthy,Healthy
+new39,healthy/healthy_05.jpg,image + literature weather risk,Healthy,Healthy
+new39,healthy/healthy_06.jpg,image + literature weather risk,Healthy,Healthy
+new39,healthy/healthy_07.jpg,image + literature weather risk,Healthy,Healthy
+new39,healthy/healthy_08.jpg,image + literature weather risk,Healthy,Healthy
+new39,healthy/healthy_09.jpg,image + literature weather risk,Healthy,Healthy
+new39,healthy/healthy_10.jpg,image + literature weather risk,Healthy,Healthy
+new39,healthy/healthy_11.jpg,image + literature weather risk,Healthy,Healthy
+new39,healthy/healthy_12.jpg,image + literature weather risk,Healthy,Healthy
+new39,healthy/healthy_13.jpg,image + literature weather risk,Healthy,Healthy
+new39,healthy/healthy_14.jpg,image + literature weather risk,Healthy,Healthy
+new39,healthy/healthy_15.jpg,image + literature weather risk,Healthy,Healthy
+new39,powdery_mildew/powdery_mildew_01.jpg,image + literature weather risk,Powdery Mildew,Powdery Mildew
+new39,powdery_mildew/powdery_mildew_02.jpg,image + literature weather risk,Powdery Mildew,Powdery Mildew
+new39,powdery_mildew/powdery_mildew_03.jpg,image + literature weather risk,Powdery Mildew,Anthracnose
+new39,powdery_mildew/powdery_mildew_04.jpg,image + literature weather risk,Powdery Mildew,Anthracnose
+new39,powdery_mildew/powdery_mildew_05.jpg,image + literature weather risk,Powdery Mildew,Powdery Mildew
+new39,powdery_mildew/powdery_mildew_06.jpg,image + literature weather risk,Powdery Mildew,Insect Damage
+new39,powdery_mildew/powdery_mildew_07.jpg,image + literature weather risk,Powdery Mildew,Yellow Leaf
+new39,powdery_mildew/powdery_mildew_08.jpg,image + literature weather risk,Powdery Mildew,Insect Damage
+new39,powdery_mildew/powdery_mildew_09.jpg,image + literature weather risk,Powdery Mildew,Insect Damage
+new39,anthracnose/anthracnose_01.jpg,weather text alone (3 classes),Anthracnose,Healthy
+new39,anthracnose/anthracnose_02.jpg,weather text alone (3 classes),Anthracnose,Healthy
+new39,anthracnose/anthracnose_03.jpg,weather text alone (3 classes),Anthracnose,Healthy
+new39,anthracnose/anthracnose_04.jpg,weather text alone (3 classes),Anthracnose,Healthy
+new39,anthracnose/anthracnose_05.jpg,weather text alone (3 classes),Anthracnose,Healthy
+new39,anthracnose/anthracnose_06.jpg,weather text alone (3 classes),Anthracnose,Healthy
+new39,anthracnose/anthracnose_07.jpg,weather text alone (3 classes),Anthracnose,Healthy
+new39,anthracnose/anthracnose_08.jpg,weather text alone (3 classes),Anthracnose,Healthy
+new39,anthracnose/anthracnose_09.jpg,weather text alone (3 classes),Anthracnose,Healthy
+new39,anthracnose/anthracnose_10.jpg,weather text alone (3 classes),Anthracnose,Healthy
+new39,anthracnose/anthracnose_11.jpg,weather text alone (3 classes),Anthracnose,Healthy
+new39,anthracnose/anthracnose_12.jpg,weather text alone (3 classes),Anthracnose,Healthy
+new39,anthracnose/anthracnose_13.jpg,weather text alone (3 classes),Anthracnose,Healthy
+new39,anthracnose/anthracnose_14.jpg,weather text alone (3 classes),Anthracnose,Healthy
+new39,anthracnose/anthracnose_15.jpg,weather text alone (3 classes),Anthracnose,Healthy
+new39,healthy/healthy_01.jpg,weather text alone (3 classes),Healthy,Healthy
+new39,healthy/healthy_02.jpg,weather text alone (3 classes),Healthy,Healthy
+new39,healthy/healthy_03.jpg,weather text alone (3 classes),Healthy,Healthy
+new39,healthy/healthy_04.jpg,weather text alone (3 classes),Healthy,Healthy
+new39,healthy/healthy_05.jpg,weather text alone (3 classes),Healthy,Healthy
+new39,healthy/healthy_06.jpg,weather text alone (3 classes),Healthy,Healthy
+new39,healthy/healthy_07.jpg,weather text alone (3 classes),Healthy,Healthy
+new39,healthy/healthy_08.jpg,weather text alone (3 classes),Healthy,Healthy
+new39,healthy/healthy_09.jpg,weather text alone (3 classes),Healthy,Healthy
+new39,healthy/healthy_10.jpg,weather text alone (3 classes),Healthy,Healthy
+new39,healthy/healthy_11.jpg,weather text alone (3 classes),Healthy,Healthy
+new39,healthy/healthy_12.jpg,weather text alone (3 classes),Healthy,Healthy
+new39,healthy/healthy_13.jpg,weather text alone (3 classes),Healthy,Healthy
+new39,healthy/healthy_14.jpg,weather text alone (3 classes),Healthy,Healthy
+new39,healthy/healthy_15.jpg,weather text alone (3 classes),Healthy,Healthy
+new39,powdery_mildew/powdery_mildew_01.jpg,weather text alone (3 classes),Powdery Mildew,Healthy
+new39,powdery_mildew/powdery_mildew_02.jpg,weather text alone (3 classes),Powdery Mildew,Healthy
+new39,powdery_mildew/powdery_mildew_03.jpg,weather text alone (3 classes),Powdery Mildew,Healthy
+new39,powdery_mildew/powdery_mildew_04.jpg,weather text alone (3 classes),Powdery Mildew,Healthy
+new39,powdery_mildew/powdery_mildew_05.jpg,weather text alone (3 classes),Powdery Mildew,Healthy
+new39,powdery_mildew/powdery_mildew_06.jpg,weather text alone (3 classes),Powdery Mildew,Healthy
+new39,powdery_mildew/powdery_mildew_07.jpg,weather text alone (3 classes),Powdery Mildew,Healthy
+new39,powdery_mildew/powdery_mildew_08.jpg,weather text alone (3 classes),Powdery Mildew,Healthy
+new39,powdery_mildew/powdery_mildew_09.jpg,weather text alone (3 classes),Powdery Mildew,Healthy
+new39,anthracnose/anthracnose_01.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_02.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_03.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Powdery Mildew
+new39,anthracnose/anthracnose_04.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Powdery Mildew
+new39,anthracnose/anthracnose_05.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_06.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Powdery Mildew
+new39,anthracnose/anthracnose_07.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Powdery Mildew
+new39,anthracnose/anthracnose_08.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Powdery Mildew
+new39,anthracnose/anthracnose_09.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Powdery Mildew
+new39,anthracnose/anthracnose_10.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_11.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Powdery Mildew
+new39,anthracnose/anthracnose_12.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_13.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_14.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_15.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Yellow Leaf
+new39,healthy/healthy_01.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+new39,healthy/healthy_02.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+new39,healthy/healthy_03.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+new39,healthy/healthy_04.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+new39,healthy/healthy_05.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+new39,healthy/healthy_06.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+new39,healthy/healthy_07.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+new39,healthy/healthy_08.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+new39,healthy/healthy_09.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+new39,healthy/healthy_10.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+new39,healthy/healthy_11.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+new39,healthy/healthy_12.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+new39,healthy/healthy_13.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+new39,healthy/healthy_14.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+new39,healthy/healthy_15.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+new39,powdery_mildew/powdery_mildew_01.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Powdery Mildew,Powdery Mildew
+new39,powdery_mildew/powdery_mildew_02.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Powdery Mildew,Powdery Mildew
+new39,powdery_mildew/powdery_mildew_03.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Powdery Mildew,Powdery Mildew
+new39,powdery_mildew/powdery_mildew_04.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Powdery Mildew,Powdery Mildew
+new39,powdery_mildew/powdery_mildew_05.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Powdery Mildew,Powdery Mildew
+new39,powdery_mildew/powdery_mildew_06.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Powdery Mildew,Powdery Mildew
+new39,powdery_mildew/powdery_mildew_07.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Powdery Mildew,Powdery Mildew
+new39,powdery_mildew/powdery_mildew_08.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Powdery Mildew,Insect Damage
+new39,powdery_mildew/powdery_mildew_09.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Powdery Mildew,Powdery Mildew
+new39,anthracnose/anthracnose_01.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Anthracnose
+new39,anthracnose/anthracnose_02.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_03.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Powdery Mildew
+new39,anthracnose/anthracnose_04.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Powdery Mildew
+new39,anthracnose/anthracnose_05.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_06.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Powdery Mildew
+new39,anthracnose/anthracnose_07.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Powdery Mildew
+new39,anthracnose/anthracnose_08.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Powdery Mildew
+new39,anthracnose/anthracnose_09.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Powdery Mildew
+new39,anthracnose/anthracnose_10.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_11.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Powdery Mildew
+new39,anthracnose/anthracnose_12.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_13.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_14.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Yellow Leaf
+new39,anthracnose/anthracnose_15.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Yellow Leaf
+new39,healthy/healthy_01.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Yellow Leaf
+new39,healthy/healthy_02.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Yellow Leaf
+new39,healthy/healthy_03.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Yellow Leaf
+new39,healthy/healthy_04.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Powdery Mildew
+new39,healthy/healthy_05.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Insect Damage
+new39,healthy/healthy_06.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Insect Damage
+new39,healthy/healthy_07.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Insect Damage
+new39,healthy/healthy_08.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Yellow Leaf
+new39,healthy/healthy_09.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Insect Damage
+new39,healthy/healthy_10.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Insect Damage
+new39,healthy/healthy_11.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Insect Damage
+new39,healthy/healthy_12.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Yellow Leaf
+new39,healthy/healthy_13.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Insect Damage
+new39,healthy/healthy_14.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Insect Damage
+new39,healthy/healthy_15.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Yellow Leaf
+new39,powdery_mildew/powdery_mildew_01.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Powdery Mildew,Powdery Mildew
+new39,powdery_mildew/powdery_mildew_02.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Powdery Mildew,Powdery Mildew
+new39,powdery_mildew/powdery_mildew_03.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Powdery Mildew,Powdery Mildew
+new39,powdery_mildew/powdery_mildew_04.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Powdery Mildew,Powdery Mildew
+new39,powdery_mildew/powdery_mildew_05.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Powdery Mildew,Powdery Mildew
+new39,powdery_mildew/powdery_mildew_06.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Powdery Mildew,Powdery Mildew
+new39,powdery_mildew/powdery_mildew_07.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Powdery Mildew,Powdery Mildew
+new39,powdery_mildew/powdery_mildew_08.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Powdery Mildew,Insect Damage
+new39,powdery_mildew/powdery_mildew_09.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Powdery Mildew,Powdery Mildew
+old45,anthracnose/anthracnose_01.jpg,image only,Anthracnose,Anthracnose
+old45,anthracnose/anthracnose_02.jpg,image only,Anthracnose,Anthracnose
+old45,anthracnose/anthracnose_03.jpg,image only,Anthracnose,Anthracnose
+old45,anthracnose/anthracnose_04.jpg,image only,Anthracnose,Anthracnose
+old45,anthracnose/anthracnose_05.jpg,image only,Anthracnose,Anthracnose
+old45,anthracnose/anthracnose_06.jpg,image only,Anthracnose,Anthracnose
+old45,anthracnose/anthracnose_07.jpg,image only,Anthracnose,Anthracnose
+old45,anthracnose/anthracnose_08.jpg,image only,Anthracnose,Anthracnose
+old45,anthracnose/anthracnose_09.jpg,image only,Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_10.jpg,image only,Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_11.jpg,image only,Anthracnose,Anthracnose
+old45,anthracnose/anthracnose_12.jpg,image only,Anthracnose,Anthracnose
+old45,anthracnose/anthracnose_13.jpg,image only,Anthracnose,Anthracnose
+old45,anthracnose/anthracnose_14.jpg,image only,Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_15.jpg,image only,Anthracnose,Anthracnose
+old45,powdery_mildew/powdery_mildew_01.jpg,image only,Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_02.jpg,image only,Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_03.jpg,image only,Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_04.jpg,image only,Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_05.jpg,image only,Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_06.jpg,image only,Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_07.jpg,image only,Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_08.jpg,image only,Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_09.jpg,image only,Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_10.jpg,image only,Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_11.jpg,image only,Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_12.jpg,image only,Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_13.jpg,image only,Powdery Mildew,Yellow Leaf
+old45,powdery_mildew/powdery_mildew_14.jpg,image only,Powdery Mildew,Insect Damage
+old45,powdery_mildew/powdery_mildew_15.jpg,image only,Powdery Mildew,Insect Damage
+old45,healthy/healthy_01.jpg,image only,Healthy,Healthy
+old45,healthy/healthy_02.jpg,image only,Healthy,Healthy
+old45,healthy/healthy_03.jpg,image only,Healthy,Healthy
+old45,healthy/healthy_04.jpg,image only,Healthy,Healthy
+old45,healthy/healthy_05.jpg,image only,Healthy,Healthy
+old45,healthy/healthy_06.jpg,image only,Healthy,Healthy
+old45,healthy/healthy_07.jpg,image only,Healthy,Healthy
+old45,healthy/healthy_08.jpg,image only,Healthy,Healthy
+old45,healthy/healthy_09.jpg,image only,Healthy,Healthy
+old45,healthy/healthy_10.jpg,image only,Healthy,Healthy
+old45,healthy/healthy_11.jpg,image only,Healthy,Healthy
+old45,healthy/healthy_12.jpg,image only,Healthy,Healthy
+old45,healthy/healthy_13.jpg,image only,Healthy,Healthy
+old45,healthy/healthy_14.jpg,image only,Healthy,Healthy
+old45,healthy/healthy_15.jpg,image only,Healthy,Healthy
+old45,anthracnose/anthracnose_01.jpg,image + weather text (SIMULATED-trained),Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_02.jpg,image + weather text (SIMULATED-trained),Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_03.jpg,image + weather text (SIMULATED-trained),Anthracnose,Healthy
+old45,anthracnose/anthracnose_04.jpg,image + weather text (SIMULATED-trained),Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_05.jpg,image + weather text (SIMULATED-trained),Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_06.jpg,image + weather text (SIMULATED-trained),Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_07.jpg,image + weather text (SIMULATED-trained),Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_08.jpg,image + weather text (SIMULATED-trained),Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_09.jpg,image + weather text (SIMULATED-trained),Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_10.jpg,image + weather text (SIMULATED-trained),Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_11.jpg,image + weather text (SIMULATED-trained),Anthracnose,Insect Damage
+old45,anthracnose/anthracnose_12.jpg,image + weather text (SIMULATED-trained),Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_13.jpg,image + weather text (SIMULATED-trained),Anthracnose,Insect Damage
+old45,anthracnose/anthracnose_14.jpg,image + weather text (SIMULATED-trained),Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_15.jpg,image + weather text (SIMULATED-trained),Anthracnose,Yellow Leaf
+old45,powdery_mildew/powdery_mildew_01.jpg,image + weather text (SIMULATED-trained),Powdery Mildew,Insect Damage
+old45,powdery_mildew/powdery_mildew_02.jpg,image + weather text (SIMULATED-trained),Powdery Mildew,Insect Damage
+old45,powdery_mildew/powdery_mildew_03.jpg,image + weather text (SIMULATED-trained),Powdery Mildew,Yellow Leaf
+old45,powdery_mildew/powdery_mildew_04.jpg,image + weather text (SIMULATED-trained),Powdery Mildew,Yellow Leaf
+old45,powdery_mildew/powdery_mildew_05.jpg,image + weather text (SIMULATED-trained),Powdery Mildew,Yellow Leaf
+old45,powdery_mildew/powdery_mildew_06.jpg,image + weather text (SIMULATED-trained),Powdery Mildew,Insect Damage
+old45,powdery_mildew/powdery_mildew_07.jpg,image + weather text (SIMULATED-trained),Powdery Mildew,Insect Damage
+old45,powdery_mildew/powdery_mildew_08.jpg,image + weather text (SIMULATED-trained),Powdery Mildew,Insect Damage
+old45,powdery_mildew/powdery_mildew_09.jpg,image + weather text (SIMULATED-trained),Powdery Mildew,Insect Damage
+old45,powdery_mildew/powdery_mildew_10.jpg,image + weather text (SIMULATED-trained),Powdery Mildew,Yellow Leaf
+old45,powdery_mildew/powdery_mildew_11.jpg,image + weather text (SIMULATED-trained),Powdery Mildew,Yellow Leaf
+old45,powdery_mildew/powdery_mildew_12.jpg,image + weather text (SIMULATED-trained),Powdery Mildew,Insect Damage
+old45,powdery_mildew/powdery_mildew_13.jpg,image + weather text (SIMULATED-trained),Powdery Mildew,Yellow Leaf
+old45,powdery_mildew/powdery_mildew_14.jpg,image + weather text (SIMULATED-trained),Powdery Mildew,Insect Damage
+old45,powdery_mildew/powdery_mildew_15.jpg,image + weather text (SIMULATED-trained),Powdery Mildew,Insect Damage
+old45,healthy/healthy_01.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+old45,healthy/healthy_02.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+old45,healthy/healthy_03.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+old45,healthy/healthy_04.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+old45,healthy/healthy_05.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+old45,healthy/healthy_06.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+old45,healthy/healthy_07.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+old45,healthy/healthy_08.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+old45,healthy/healthy_09.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+old45,healthy/healthy_10.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+old45,healthy/healthy_11.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+old45,healthy/healthy_12.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+old45,healthy/healthy_13.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+old45,healthy/healthy_14.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+old45,healthy/healthy_15.jpg,image + weather text (SIMULATED-trained),Healthy,Healthy
+old45,anthracnose/anthracnose_01.jpg,image + literature weather risk,Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_02.jpg,image + literature weather risk,Anthracnose,Anthracnose
+old45,anthracnose/anthracnose_03.jpg,image + literature weather risk,Anthracnose,Healthy
+old45,anthracnose/anthracnose_04.jpg,image + literature weather risk,Anthracnose,Anthracnose
+old45,anthracnose/anthracnose_05.jpg,image + literature weather risk,Anthracnose,Anthracnose
+old45,anthracnose/anthracnose_06.jpg,image + literature weather risk,Anthracnose,Anthracnose
+old45,anthracnose/anthracnose_07.jpg,image + literature weather risk,Anthracnose,Anthracnose
+old45,anthracnose/anthracnose_08.jpg,image + literature weather risk,Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_09.jpg,image + literature weather risk,Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_10.jpg,image + literature weather risk,Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_11.jpg,image + literature weather risk,Anthracnose,Anthracnose
+old45,anthracnose/anthracnose_12.jpg,image + literature weather risk,Anthracnose,Anthracnose
+old45,anthracnose/anthracnose_13.jpg,image + literature weather risk,Anthracnose,Anthracnose
+old45,anthracnose/anthracnose_14.jpg,image + literature weather risk,Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_15.jpg,image + literature weather risk,Anthracnose,Anthracnose
+old45,powdery_mildew/powdery_mildew_01.jpg,image + literature weather risk,Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_02.jpg,image + literature weather risk,Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_03.jpg,image + literature weather risk,Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_04.jpg,image + literature weather risk,Powdery Mildew,Yellow Leaf
+old45,powdery_mildew/powdery_mildew_05.jpg,image + literature weather risk,Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_06.jpg,image + literature weather risk,Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_07.jpg,image + literature weather risk,Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_08.jpg,image + literature weather risk,Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_09.jpg,image + literature weather risk,Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_10.jpg,image + literature weather risk,Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_11.jpg,image + literature weather risk,Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_12.jpg,image + literature weather risk,Powdery Mildew,Insect Damage
+old45,powdery_mildew/powdery_mildew_13.jpg,image + literature weather risk,Powdery Mildew,Yellow Leaf
+old45,powdery_mildew/powdery_mildew_14.jpg,image + literature weather risk,Powdery Mildew,Insect Damage
+old45,powdery_mildew/powdery_mildew_15.jpg,image + literature weather risk,Powdery Mildew,Insect Damage
+old45,healthy/healthy_01.jpg,image + literature weather risk,Healthy,Healthy
+old45,healthy/healthy_02.jpg,image + literature weather risk,Healthy,Healthy
+old45,healthy/healthy_03.jpg,image + literature weather risk,Healthy,Healthy
+old45,healthy/healthy_04.jpg,image + literature weather risk,Healthy,Healthy
+old45,healthy/healthy_05.jpg,image + literature weather risk,Healthy,Healthy
+old45,healthy/healthy_06.jpg,image + literature weather risk,Healthy,Healthy
+old45,healthy/healthy_07.jpg,image + literature weather risk,Healthy,Healthy
+old45,healthy/healthy_08.jpg,image + literature weather risk,Healthy,Healthy
+old45,healthy/healthy_09.jpg,image + literature weather risk,Healthy,Healthy
+old45,healthy/healthy_10.jpg,image + literature weather risk,Healthy,Healthy
+old45,healthy/healthy_11.jpg,image + literature weather risk,Healthy,Healthy
+old45,healthy/healthy_12.jpg,image + literature weather risk,Healthy,Healthy
+old45,healthy/healthy_13.jpg,image + literature weather risk,Healthy,Healthy
+old45,healthy/healthy_14.jpg,image + literature weather risk,Healthy,Healthy
+old45,healthy/healthy_15.jpg,image + literature weather risk,Healthy,Healthy
+old45,anthracnose/anthracnose_01.jpg,weather text alone (3 classes),Anthracnose,Healthy
+old45,anthracnose/anthracnose_02.jpg,weather text alone (3 classes),Anthracnose,Healthy
+old45,anthracnose/anthracnose_03.jpg,weather text alone (3 classes),Anthracnose,Healthy
+old45,anthracnose/anthracnose_04.jpg,weather text alone (3 classes),Anthracnose,Healthy
+old45,anthracnose/anthracnose_05.jpg,weather text alone (3 classes),Anthracnose,Healthy
+old45,anthracnose/anthracnose_06.jpg,weather text alone (3 classes),Anthracnose,Healthy
+old45,anthracnose/anthracnose_07.jpg,weather text alone (3 classes),Anthracnose,Healthy
+old45,anthracnose/anthracnose_08.jpg,weather text alone (3 classes),Anthracnose,Healthy
+old45,anthracnose/anthracnose_09.jpg,weather text alone (3 classes),Anthracnose,Healthy
+old45,anthracnose/anthracnose_10.jpg,weather text alone (3 classes),Anthracnose,Healthy
+old45,anthracnose/anthracnose_11.jpg,weather text alone (3 classes),Anthracnose,Healthy
+old45,anthracnose/anthracnose_12.jpg,weather text alone (3 classes),Anthracnose,Healthy
+old45,anthracnose/anthracnose_13.jpg,weather text alone (3 classes),Anthracnose,Healthy
+old45,anthracnose/anthracnose_14.jpg,weather text alone (3 classes),Anthracnose,Healthy
+old45,anthracnose/anthracnose_15.jpg,weather text alone (3 classes),Anthracnose,Healthy
+old45,powdery_mildew/powdery_mildew_01.jpg,weather text alone (3 classes),Powdery Mildew,Healthy
+old45,powdery_mildew/powdery_mildew_02.jpg,weather text alone (3 classes),Powdery Mildew,Healthy
+old45,powdery_mildew/powdery_mildew_03.jpg,weather text alone (3 classes),Powdery Mildew,Healthy
+old45,powdery_mildew/powdery_mildew_04.jpg,weather text alone (3 classes),Powdery Mildew,Healthy
+old45,powdery_mildew/powdery_mildew_05.jpg,weather text alone (3 classes),Powdery Mildew,Healthy
+old45,powdery_mildew/powdery_mildew_06.jpg,weather text alone (3 classes),Powdery Mildew,Healthy
+old45,powdery_mildew/powdery_mildew_07.jpg,weather text alone (3 classes),Powdery Mildew,Healthy
+old45,powdery_mildew/powdery_mildew_08.jpg,weather text alone (3 classes),Powdery Mildew,Healthy
+old45,powdery_mildew/powdery_mildew_09.jpg,weather text alone (3 classes),Powdery Mildew,Healthy
+old45,powdery_mildew/powdery_mildew_10.jpg,weather text alone (3 classes),Powdery Mildew,Healthy
+old45,powdery_mildew/powdery_mildew_11.jpg,weather text alone (3 classes),Powdery Mildew,Healthy
+old45,powdery_mildew/powdery_mildew_12.jpg,weather text alone (3 classes),Powdery Mildew,Healthy
+old45,powdery_mildew/powdery_mildew_13.jpg,weather text alone (3 classes),Powdery Mildew,Healthy
+old45,powdery_mildew/powdery_mildew_14.jpg,weather text alone (3 classes),Powdery Mildew,Healthy
+old45,powdery_mildew/powdery_mildew_15.jpg,weather text alone (3 classes),Powdery Mildew,Healthy
+old45,healthy/healthy_01.jpg,weather text alone (3 classes),Healthy,Healthy
+old45,healthy/healthy_02.jpg,weather text alone (3 classes),Healthy,Healthy
+old45,healthy/healthy_03.jpg,weather text alone (3 classes),Healthy,Healthy
+old45,healthy/healthy_04.jpg,weather text alone (3 classes),Healthy,Healthy
+old45,healthy/healthy_05.jpg,weather text alone (3 classes),Healthy,Healthy
+old45,healthy/healthy_06.jpg,weather text alone (3 classes),Healthy,Healthy
+old45,healthy/healthy_07.jpg,weather text alone (3 classes),Healthy,Healthy
+old45,healthy/healthy_08.jpg,weather text alone (3 classes),Healthy,Healthy
+old45,healthy/healthy_09.jpg,weather text alone (3 classes),Healthy,Healthy
+old45,healthy/healthy_10.jpg,weather text alone (3 classes),Healthy,Healthy
+old45,healthy/healthy_11.jpg,weather text alone (3 classes),Healthy,Healthy
+old45,healthy/healthy_12.jpg,weather text alone (3 classes),Healthy,Healthy
+old45,healthy/healthy_13.jpg,weather text alone (3 classes),Healthy,Healthy
+old45,healthy/healthy_14.jpg,weather text alone (3 classes),Healthy,Healthy
+old45,healthy/healthy_15.jpg,weather text alone (3 classes),Healthy,Healthy
+old45,anthracnose/anthracnose_01.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Powdery Mildew
+old45,anthracnose/anthracnose_02.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Powdery Mildew
+old45,anthracnose/anthracnose_03.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Powdery Mildew
+old45,anthracnose/anthracnose_04.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_05.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Powdery Mildew
+old45,anthracnose/anthracnose_06.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_07.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Powdery Mildew
+old45,anthracnose/anthracnose_08.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Powdery Mildew
+old45,anthracnose/anthracnose_09.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Powdery Mildew
+old45,anthracnose/anthracnose_10.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_11.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Powdery Mildew
+old45,anthracnose/anthracnose_12.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Powdery Mildew
+old45,anthracnose/anthracnose_13.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Powdery Mildew
+old45,anthracnose/anthracnose_14.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_15.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Anthracnose,Yellow Leaf
+old45,powdery_mildew/powdery_mildew_01.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_02.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_03.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_04.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_05.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_06.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_07.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_08.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_09.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_10.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_11.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_12.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_13.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_14.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Powdery Mildew,Insect Damage
+old45,powdery_mildew/powdery_mildew_15.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Powdery Mildew,Powdery Mildew
+old45,healthy/healthy_01.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+old45,healthy/healthy_02.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+old45,healthy/healthy_03.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+old45,healthy/healthy_04.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+old45,healthy/healthy_05.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+old45,healthy/healthy_06.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+old45,healthy/healthy_07.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+old45,healthy/healthy_08.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+old45,healthy/healthy_09.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+old45,healthy/healthy_10.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+old45,healthy/healthy_11.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+old45,healthy/healthy_12.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+old45,healthy/healthy_13.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+old45,healthy/healthy_14.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+old45,healthy/healthy_15.jpg,"image + weather text (Oct-Dec 2025 dates, SIMULATED rule)",Healthy,Healthy
+old45,anthracnose/anthracnose_01.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Powdery Mildew
+old45,anthracnose/anthracnose_02.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Powdery Mildew
+old45,anthracnose/anthracnose_03.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Powdery Mildew
+old45,anthracnose/anthracnose_04.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_05.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Powdery Mildew
+old45,anthracnose/anthracnose_06.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_07.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Powdery Mildew
+old45,anthracnose/anthracnose_08.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Powdery Mildew
+old45,anthracnose/anthracnose_09.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Powdery Mildew
+old45,anthracnose/anthracnose_10.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_11.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Powdery Mildew
+old45,anthracnose/anthracnose_12.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Powdery Mildew
+old45,anthracnose/anthracnose_13.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Powdery Mildew
+old45,anthracnose/anthracnose_14.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Yellow Leaf
+old45,anthracnose/anthracnose_15.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Anthracnose,Yellow Leaf
+old45,powdery_mildew/powdery_mildew_01.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_02.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_03.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_04.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_05.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_06.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_07.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_08.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_09.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_10.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_11.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_12.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_13.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Powdery Mildew,Powdery Mildew
+old45,powdery_mildew/powdery_mildew_14.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Powdery Mildew,Insect Damage
+old45,powdery_mildew/powdery_mildew_15.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Powdery Mildew,Powdery Mildew
+old45,healthy/healthy_01.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Insect Damage
+old45,healthy/healthy_02.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Insect Damage
+old45,healthy/healthy_03.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Insect Damage
+old45,healthy/healthy_04.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Insect Damage
+old45,healthy/healthy_05.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Insect Damage
+old45,healthy/healthy_06.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Yellow Leaf
+old45,healthy/healthy_07.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Insect Damage
+old45,healthy/healthy_08.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Yellow Leaf
+old45,healthy/healthy_09.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Insect Damage
+old45,healthy/healthy_10.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Insect Damage
+old45,healthy/healthy_11.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Insect Damage
+old45,healthy/healthy_12.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Yellow Leaf
+old45,healthy/healthy_13.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Insect Damage
+old45,healthy/healthy_14.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Insect Damage
+old45,healthy/healthy_15.jpg,"image + weather text (Oct-Dec 2025 dates, uniform)",Healthy,Yellow Leaf

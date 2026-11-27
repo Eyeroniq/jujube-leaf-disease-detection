@@ -1,0 +1,1005 @@
+path,class,group,split
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/1.jpg,Anthracnose,0,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/10.jpg,Anthracnose,1,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/101.jpg,Anthracnose,2,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/102.jpg,Anthracnose,3,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/103.jpg,Anthracnose,4,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/104.jpg,Anthracnose,5,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/105.jpg,Anthracnose,6,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/106.jpg,Anthracnose,7,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/108.jpg,Anthracnose,8,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/109.jpg,Anthracnose,9,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/11.jpg,Anthracnose,10,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/110.jpg,Anthracnose,11,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/111.jpg,Anthracnose,12,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/112.jpg,Anthracnose,13,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/113.jpg,Anthracnose,14,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/114.jpg,Anthracnose,15,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/116.jpg,Anthracnose,16,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/117.jpg,Anthracnose,17,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/120.jpg,Anthracnose,18,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/121.jpg,Anthracnose,19,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/123.jpg,Anthracnose,20,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/124.jpg,Anthracnose,21,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/125.jpg,Anthracnose,22,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/126.jpg,Anthracnose,23,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/129.jpg,Anthracnose,24,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/13.jpg,Anthracnose,25,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/131.jpg,Anthracnose,26,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/132.jpg,Anthracnose,27,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/134.jpg,Anthracnose,28,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/135.jpg,Anthracnose,29,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/136.jpg,Anthracnose,30,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/137.jpg,Anthracnose,31,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/138.jpg,Anthracnose,32,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/139.jpg,Anthracnose,33,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/14.jpg,Anthracnose,34,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/140.jpg,Anthracnose,35,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/141.jpg,Anthracnose,36,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/142.jpg,Anthracnose,37,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/143.jpg,Anthracnose,38,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/144.jpg,Anthracnose,39,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/146.jpg,Anthracnose,40,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/148.jpg,Anthracnose,41,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/149.jpg,Anthracnose,42,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/15.jpg,Anthracnose,43,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/150.jpg,Anthracnose,44,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/151.jpg,Anthracnose,45,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/153.jpg,Anthracnose,46,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/154.jpg,Anthracnose,47,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/155.jpg,Anthracnose,48,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/156.jpg,Anthracnose,49,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/157.jpg,Anthracnose,50,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/158.jpg,Anthracnose,51,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/16.jpg,Anthracnose,52,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/160.jpg,Anthracnose,53,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/161.jpg,Anthracnose,54,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/162.jpg,Anthracnose,55,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/163.jpg,Anthracnose,56,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/164.jpg,Anthracnose,57,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/165.jpg,Anthracnose,58,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/166.jpg,Anthracnose,59,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/168.jpg,Anthracnose,60,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/169.jpg,Anthracnose,61,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/170.jpg,Anthracnose,62,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/172.jpg,Anthracnose,63,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/173.jpg,Anthracnose,64,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/174.jpg,Anthracnose,65,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/175.jpg,Anthracnose,66,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/177.jpg,Anthracnose,67,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/178.jpg,Anthracnose,68,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/179.jpg,Anthracnose,69,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/18.jpg,Anthracnose,70,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/180.jpg,Anthracnose,71,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/181.jpg,Anthracnose,72,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/182.jpg,Anthracnose,73,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/183.jpg,Anthracnose,74,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/184.jpg,Anthracnose,75,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/185.jpg,Anthracnose,76,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/186.jpg,Anthracnose,77,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/187.jpg,Anthracnose,78,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/188.jpg,Anthracnose,79,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/189.jpg,Anthracnose,80,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/190.jpg,Anthracnose,81,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/191.jpg,Anthracnose,82,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/192.jpg,Anthracnose,83,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/193.jpg,Anthracnose,84,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/194.jpg,Anthracnose,85,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/195.jpg,Anthracnose,86,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/196.jpg,Anthracnose,87,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/197.jpg,Anthracnose,88,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/198.jpg,Anthracnose,89,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/199.jpg,Anthracnose,90,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/2.jpg,Anthracnose,91,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/20.jpg,Anthracnose,92,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/200.jpg,Anthracnose,93,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/201.jpg,Anthracnose,94,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/202.jpg,Anthracnose,95,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/203.jpg,Anthracnose,96,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/205.jpg,Anthracnose,97,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/206.jpg,Anthracnose,98,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/207.jpg,Anthracnose,99,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/209.jpg,Anthracnose,100,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/210.jpg,Anthracnose,101,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/211.jpg,Anthracnose,102,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/212.jpg,Anthracnose,103,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/213.jpg,Anthracnose,104,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/214.jpg,Anthracnose,105,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/217.jpg,Anthracnose,106,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/219.jpg,Anthracnose,107,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/22.jpg,Anthracnose,108,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/220.jpg,Anthracnose,109,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/221.jpg,Anthracnose,110,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/222.jpg,Anthracnose,111,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/223.jpg,Anthracnose,112,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/226.jpg,Anthracnose,113,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/227.jpg,Anthracnose,114,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/228.jpg,Anthracnose,115,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/229.jpg,Anthracnose,116,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/23.jpg,Anthracnose,117,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/230.jpg,Anthracnose,118,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/231.jpg,Anthracnose,119,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/232.jpg,Anthracnose,120,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/233.jpg,Anthracnose,121,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/234.jpg,Anthracnose,122,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/235.jpg,Anthracnose,123,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/236.jpg,Anthracnose,124,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/237.jpg,Anthracnose,125,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/238.jpg,Anthracnose,126,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/239.jpg,Anthracnose,127,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/240.jpg,Anthracnose,128,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/242.jpg,Anthracnose,129,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/243.jpg,Anthracnose,130,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/244.jpg,Anthracnose,131,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/246.jpg,Anthracnose,132,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/247.jpg,Anthracnose,133,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/248.jpg,Anthracnose,134,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/249.jpg,Anthracnose,135,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/250.jpg,Anthracnose,136,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/251.jpg,Anthracnose,137,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/252.jpg,Anthracnose,138,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/253.jpg,Anthracnose,139,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/254.jpg,Anthracnose,140,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/255.jpg,Anthracnose,141,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/256.jpg,Anthracnose,142,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/257.jpg,Anthracnose,143,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/258.jpg,Anthracnose,144,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/259.jpg,Anthracnose,145,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/26.jpg,Anthracnose,146,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/260.jpg,Anthracnose,147,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/262.jpg,Anthracnose,148,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/263.jpg,Anthracnose,149,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/264.jpg,Anthracnose,150,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/265.jpg,Anthracnose,151,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/267.jpg,Anthracnose,152,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/268.jpg,Anthracnose,153,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/269.jpg,Anthracnose,154,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/27.jpg,Anthracnose,155,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/270.jpg,Anthracnose,156,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/271.jpg,Anthracnose,157,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/272.jpg,Anthracnose,158,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/273.jpg,Anthracnose,159,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/274.jpg,Anthracnose,160,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/275.jpg,Anthracnose,161,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/276.jpg,Anthracnose,162,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/277.jpg,Anthracnose,163,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/278.jpg,Anthracnose,164,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/279.jpg,Anthracnose,165,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/280.jpg,Anthracnose,166,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/281.jpg,Anthracnose,18,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/282.jpg,Anthracnose,167,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/283.jpg,Anthracnose,168,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/284.jpg,Anthracnose,169,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/285.jpg,Anthracnose,170,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/286.jpg,Anthracnose,171,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/287.jpg,Anthracnose,172,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/288.jpg,Anthracnose,173,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/289.jpg,Anthracnose,174,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/29.jpg,Anthracnose,175,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/291.jpg,Anthracnose,176,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/293.jpg,Anthracnose,177,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/295.jpg,Anthracnose,178,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/297.jpg,Anthracnose,179,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/299.jpg,Anthracnose,180,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/3.jpg,Anthracnose,181,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/30.jpg,Anthracnose,182,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/300.jpg,Anthracnose,183,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/31.jpg,Anthracnose,184,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/32.jpg,Anthracnose,185,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/34.jpg,Anthracnose,186,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/35.jpg,Anthracnose,187,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/36.jpg,Anthracnose,188,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/37.jpg,Anthracnose,189,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/39.jpg,Anthracnose,190,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/4.jpg,Anthracnose,191,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/40.jpg,Anthracnose,192,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/41.jpg,Anthracnose,193,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/42.jpg,Anthracnose,194,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/43.jpg,Anthracnose,195,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/44.jpg,Anthracnose,196,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/45.jpg,Anthracnose,197,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/46.jpg,Anthracnose,198,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/47.jpg,Anthracnose,199,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/5.jpg,Anthracnose,200,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/50.jpg,Anthracnose,201,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/51.jpg,Anthracnose,202,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/52.jpg,Anthracnose,203,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/53.jpg,Anthracnose,204,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/54.jpg,Anthracnose,205,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/55.jpg,Anthracnose,206,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/56.jpg,Anthracnose,207,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/57.jpg,Anthracnose,208,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/58.jpg,Anthracnose,209,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/59.jpg,Anthracnose,210,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/6.jpg,Anthracnose,211,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/61.jpg,Anthracnose,212,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/62.jpg,Anthracnose,213,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/64.jpg,Anthracnose,214,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/66.jpg,Anthracnose,215,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/68.jpg,Anthracnose,216,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/69.jpg,Anthracnose,217,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/7.jpg,Anthracnose,218,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/70.jpg,Anthracnose,219,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/71.jpg,Anthracnose,220,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/72.jpg,Anthracnose,221,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/73.jpg,Anthracnose,222,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/75.jpg,Anthracnose,223,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/76.jpg,Anthracnose,224,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/78.jpg,Anthracnose,225,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/79.jpg,Anthracnose,226,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/80.jpg,Anthracnose,227,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/81.jpg,Anthracnose,228,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/82.jpg,Anthracnose,229,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/84.jpg,Anthracnose,230,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/85.jpg,Anthracnose,231,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/86.jpg,Anthracnose,232,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/87.jpg,Anthracnose,187,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/88.jpg,Anthracnose,233,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/89.jpg,Anthracnose,234,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/9.jpg,Anthracnose,235,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/91.jpg,Anthracnose,236,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/93.jpg,Anthracnose,237,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/94.jpg,Anthracnose,238,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/95.jpg,Anthracnose,239,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/96.jpg,Anthracnose,240,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/97.jpg,Anthracnose,241,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/98.jpg,Anthracnose,242,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Anthracnose/99.jpg,Anthracnose,243,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/1.jpg,Healthy,244,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/10.jpg,Healthy,245,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/100.jpg,Healthy,246,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/102.jpg,Healthy,247,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/103.jpg,Healthy,248,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/105.jpg,Healthy,249,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/106.jpg,Healthy,250,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/107.jpg,Healthy,251,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/108.jpg,Healthy,252,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/11.jpg,Healthy,253,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/110.jpg,Healthy,254,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/111.jpg,Healthy,255,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/113.jpg,Healthy,256,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/115.jpg,Healthy,257,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/117.jpg,Healthy,258,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/118.jpg,Healthy,259,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/119.jpg,Healthy,260,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/12.jpg,Healthy,261,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/121.jpg,Healthy,262,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/125.jpg,Healthy,263,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/126.jpg,Healthy,264,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/128.jpg,Healthy,265,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/13.jpg,Healthy,266,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/130.jpg,Healthy,267,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/131.jpg,Healthy,268,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/132.jpg,Healthy,269,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/133.jpg,Healthy,270,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/136.jpg,Healthy,271,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/137.jpg,Healthy,272,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/138.jpg,Healthy,273,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/14.jpg,Healthy,274,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/140.jpg,Healthy,275,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/142.jpg,Healthy,276,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/145.jpg,Healthy,277,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/148.jpg,Healthy,278,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/149.jpg,Healthy,279,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/15.jpg,Healthy,280,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/150.jpg,Healthy,281,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/153.jpg,Healthy,282,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/154.jpg,Healthy,283,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/155.jpg,Healthy,284,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/156.jpg,Healthy,285,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/158.jpg,Healthy,286,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/159.jpg,Healthy,287,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/16.jpg,Healthy,288,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/160.jpg,Healthy,289,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/162.jpg,Healthy,290,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/164.jpg,Healthy,291,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/166.jpg,Healthy,292,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/167.jpg,Healthy,293,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/168.jpg,Healthy,294,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/169.jpg,Healthy,295,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/170.jpg,Healthy,296,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/171.jpg,Healthy,297,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/172.jpg,Healthy,298,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/173.jpg,Healthy,299,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/174.jpg,Healthy,300,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/176.jpg,Healthy,301,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/177.jpg,Healthy,302,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/178.jpg,Healthy,303,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/179.jpg,Healthy,304,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/180.jpg,Healthy,305,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/181.jpg,Healthy,306,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/182.jpg,Healthy,307,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/183.jpg,Healthy,308,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/184.jpg,Healthy,309,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/186.jpg,Healthy,310,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/187.jpg,Healthy,311,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/188.jpg,Healthy,312,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/189.jpg,Healthy,313,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/192.jpg,Healthy,314,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/193.jpg,Healthy,315,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/194.jpg,Healthy,316,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/195.jpg,Healthy,317,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/196.jpg,Healthy,318,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/197.jpg,Healthy,319,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/198.jpg,Healthy,320,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/199.jpg,Healthy,321,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/20.jpg,Healthy,322,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/200.jpg,Healthy,323,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/201.jpg,Healthy,324,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/202.jpg,Healthy,325,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/203.jpg,Healthy,326,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/204.jpg,Healthy,327,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/205.jpg,Healthy,328,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/208.jpg,Healthy,329,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/209.jpg,Healthy,330,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/21.jpg,Healthy,331,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/210.jpg,Healthy,332,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/214.jpg,Healthy,333,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/216.jpg,Healthy,334,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/218.jpg,Healthy,335,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/219.jpg,Healthy,336,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/22.jpg,Healthy,337,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/220.jpg,Healthy,338,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/221.jpg,Healthy,339,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/224.jpg,Healthy,340,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/229.jpg,Healthy,341,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/23.jpg,Healthy,342,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/230.jpg,Healthy,343,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/231.jpg,Healthy,344,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/232.jpg,Healthy,345,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/233.jpg,Healthy,346,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/234.jpg,Healthy,347,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/235.jpg,Healthy,348,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/236.jpg,Healthy,349,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/237.jpg,Healthy,350,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/238.jpg,Healthy,351,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/239.jpg,Healthy,352,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/242.jpg,Healthy,353,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/244.jpg,Healthy,354,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/245.jpg,Healthy,355,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/246.jpg,Healthy,356,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/247.jpg,Healthy,357,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/248.jpg,Healthy,358,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/250.jpg,Healthy,359,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/251.jpg,Healthy,360,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/252.jpg,Healthy,361,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/253.jpg,Healthy,362,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/254.jpg,Healthy,363,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/255.jpg,Healthy,364,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/256.jpg,Healthy,365,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/257.jpg,Healthy,366,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/259.jpg,Healthy,367,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/260.jpg,Healthy,368,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/261.jpg,Healthy,369,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/262.jpg,Healthy,370,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/264.jpg,Healthy,371,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/265.jpg,Healthy,372,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/266.jpg,Healthy,373,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/269.jpg,Healthy,375,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/27.jpg,Healthy,376,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/272.jpg,Healthy,377,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/273.jpg,Healthy,378,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/274.jpg,Healthy,379,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/275.jpg,Healthy,380,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/278.jpg,Healthy,381,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/280.jpg,Healthy,382,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/281.jpg,Healthy,383,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/284.jpg,Healthy,384,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/285.jpg,Healthy,385,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/286.jpg,Healthy,386,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/288.jpg,Healthy,387,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/289.jpg,Healthy,388,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/29.jpg,Healthy,389,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/290.jpg,Healthy,390,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/293.jpg,Healthy,391,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/295.jpg,Healthy,302,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/296.jpg,Healthy,392,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/298.jpg,Healthy,393,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/299.jpg,Healthy,394,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/3.jpg,Healthy,395,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/30.jpg,Healthy,396,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/300.jpg,Healthy,397,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/31.jpg,Healthy,398,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/32.jpg,Healthy,399,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/33.jpg,Healthy,400,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/35.jpg,Healthy,401,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/36.jpg,Healthy,402,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/37.jpg,Healthy,403,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/38.jpg,Healthy,404,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/39.jpg,Healthy,405,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/4.jpg,Healthy,406,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/40.jpg,Healthy,407,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/41.jpg,Healthy,408,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/44.jpg,Healthy,409,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/45.jpg,Healthy,410,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/47.jpg,Healthy,411,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/5.jpg,Healthy,412,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/50.jpg,Healthy,413,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/52.jpg,Healthy,414,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/53.jpg,Healthy,415,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/54.jpg,Healthy,416,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/56.jpg,Healthy,417,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/59.jpg,Healthy,418,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/6.jpg,Healthy,419,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/61.jpg,Healthy,420,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/63.jpg,Healthy,421,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/64.jpg,Healthy,422,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/65.jpg,Healthy,423,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/67.jpg,Healthy,424,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/69.jpg,Healthy,425,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/71.jpg,Healthy,426,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/72.jpg,Healthy,427,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/73.jpg,Healthy,428,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/75.jpg,Healthy,429,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/78.jpg,Healthy,430,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/79.jpg,Healthy,431,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/8.jpg,Healthy,432,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/81.jpg,Healthy,433,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/82.jpg,Healthy,434,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/83.jpg,Healthy,435,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/86.jpg,Healthy,436,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/88.jpg,Healthy,437,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/89.jpg,Healthy,438,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/9.jpg,Healthy,439,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/91.jpg,Healthy,440,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/93.jpg,Healthy,441,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/94.jpg,Healthy,442,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/96.jpg,Healthy,443,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/98.jpg,Healthy,444,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Healthy/99.jpg,Healthy,445,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/1.jpg,Insect Damage,446,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/10.jpg,Insect Damage,447,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/100.jpg,Insect Damage,448,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/103.jpg,Insect Damage,449,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/105.jpg,Insect Damage,450,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/107.jpg,Insect Damage,452,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/108.jpg,Insect Damage,453,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/110.jpg,Insect Damage,454,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/112.jpg,Insect Damage,455,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/113.jpg,Insect Damage,456,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/115.jpg,Insect Damage,457,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/117.jpg,Insect Damage,458,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/118.jpg,Insect Damage,459,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/12.jpg,Insect Damage,460,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/121.jpg,Insect Damage,461,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/123.jpg,Insect Damage,462,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/124.jpg,Insect Damage,463,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/127.jpg,Insect Damage,464,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/129.jpg,Insect Damage,465,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/13.jpg,Insect Damage,466,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/132.jpg,Insect Damage,467,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/134.jpg,Insect Damage,468,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/135.jpg,Insect Damage,469,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/138.jpg,Insect Damage,470,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/139.jpg,Insect Damage,471,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/140.jpg,Insect Damage,472,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/141.jpg,Insect Damage,473,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/142.jpg,Insect Damage,474,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/143.jpg,Insect Damage,475,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/144.jpg,Insect Damage,476,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/146.jpg,Insect Damage,477,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/148.jpg,Insect Damage,478,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/149.jpg,Insect Damage,479,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/15.jpg,Insect Damage,480,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/150.jpg,Insect Damage,481,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/152.jpg,Insect Damage,482,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/153.jpg,Insect Damage,483,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/154.jpg,Insect Damage,484,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/155.jpg,Insect Damage,485,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/156.jpg,Insect Damage,486,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/158.jpg,Insect Damage,488,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/159.jpg,Insect Damage,489,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/160.jpg,Insect Damage,490,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/161.jpg,Insect Damage,491,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/162.jpg,Insect Damage,492,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/164.jpg,Insect Damage,493,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/166.jpg,Insect Damage,494,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/167.jpg,Insect Damage,495,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/168.jpg,Insect Damage,496,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/169.jpg,Insect Damage,497,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/171.jpg,Insect Damage,498,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/172.jpg,Insect Damage,499,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/174.jpg,Insect Damage,500,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/179.jpg,Insect Damage,501,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/18.jpg,Insect Damage,502,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/180.jpg,Insect Damage,503,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/184.jpg,Insect Damage,504,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/186.jpg,Insect Damage,505,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/188.jpg,Insect Damage,506,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/19.jpg,Insect Damage,507,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/190.jpg,Insect Damage,508,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/191.jpg,Insect Damage,509,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/192.jpg,Insect Damage,510,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/194.jpg,Insect Damage,511,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/196.jpg,Insect Damage,512,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/197.jpg,Insect Damage,513,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/198.jpg,Insect Damage,514,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/2.jpg,Insect Damage,515,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/20.jpg,Insect Damage,516,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/200.jpg,Insect Damage,517,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/201.jpg,Insect Damage,518,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/203.jpg,Insect Damage,519,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/206.jpg,Insect Damage,489,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/211.jpg,Insect Damage,521,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/214.jpg,Insect Damage,522,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/215.jpg,Insect Damage,523,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/217.jpg,Insect Damage,524,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/218.jpg,Insect Damage,525,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/219.jpg,Insect Damage,526,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/22.jpg,Insect Damage,527,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/223.jpg,Insect Damage,528,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/224.jpg,Insect Damage,529,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/225.jpg,Insect Damage,530,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/229.jpg,Insect Damage,531,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/231.jpg,Insect Damage,532,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/232.jpg,Insect Damage,533,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/233.jpg,Insect Damage,534,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/235.jpg,Insect Damage,535,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/237.jpg,Insect Damage,536,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/24.jpg,Insect Damage,537,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/240.jpg,Insect Damage,538,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/244.jpg,Insect Damage,539,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/245.jpg,Insect Damage,540,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/249.jpg,Insect Damage,541,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/250.jpg,Insect Damage,542,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/251.jpg,Insect Damage,543,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/252.jpg,Insect Damage,544,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/254.jpg,Insect Damage,545,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/256.jpg,Insect Damage,546,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/257.jpg,Insect Damage,547,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/258.jpg,Insect Damage,548,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/259.jpg,Insect Damage,549,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/26.jpg,Insect Damage,550,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/261.jpg,Insect Damage,551,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/262.jpg,Insect Damage,552,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/263.jpg,Insect Damage,553,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/264.jpg,Insect Damage,554,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/265.jpg,Insect Damage,555,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/267.jpg,Insect Damage,556,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/268.jpg,Insect Damage,557,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/270.jpg,Insect Damage,558,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/271.jpg,Insect Damage,559,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/272.jpg,Insect Damage,560,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/273.jpg,Insect Damage,561,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/274.jpg,Insect Damage,562,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/277.jpg,Insect Damage,563,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/278.jpg,Insect Damage,564,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/279.jpg,Insect Damage,565,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/28.jpg,Insect Damage,566,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/280.jpg,Insect Damage,567,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/282.jpg,Insect Damage,568,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/283.jpg,Insect Damage,569,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/285.jpg,Insect Damage,570,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/286.jpg,Insect Damage,571,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/287.jpg,Insect Damage,572,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/288.jpg,Insect Damage,573,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/289.jpg,Insect Damage,574,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/290.jpg,Insect Damage,575,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/292.jpg,Insect Damage,576,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/293.jpg,Insect Damage,577,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/294.jpg,Insect Damage,578,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/295.jpg,Insect Damage,579,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/296.jpg,Insect Damage,580,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/297.jpg,Insect Damage,581,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/298.jpg,Insect Damage,582,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/299.jpg,Insect Damage,583,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/3.jpg,Insect Damage,584,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/31.jpg,Insect Damage,585,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/32.jpg,Insect Damage,586,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/33.jpg,Insect Damage,587,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/34.jpg,Insect Damage,588,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/38.jpg,Insect Damage,589,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/4.jpg,Insect Damage,590,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/41.jpg,Insect Damage,591,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/42.jpg,Insect Damage,592,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/44.jpg,Insect Damage,593,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/47.jpg,Insect Damage,594,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/5.jpg,Insect Damage,595,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/50.jpg,Insect Damage,596,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/51.jpg,Insect Damage,597,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/58.jpg,Insect Damage,598,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/59.jpg,Insect Damage,599,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/6.jpg,Insect Damage,600,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/61.jpg,Insect Damage,601,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/62.jpg,Insect Damage,602,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/63.jpg,Insect Damage,603,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/64.jpg,Insect Damage,604,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/65.jpg,Insect Damage,605,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/67.jpg,Insect Damage,606,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/68.jpg,Insect Damage,607,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/69.jpg,Insect Damage,608,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/7.jpg,Insect Damage,609,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/70.jpg,Insect Damage,610,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/72.jpg,Insect Damage,611,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/74.jpg,Insect Damage,612,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/75.jpg,Insect Damage,613,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/76.jpg,Insect Damage,614,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/77.jpg,Insect Damage,615,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/79.jpg,Insect Damage,616,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/8.jpg,Insect Damage,617,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/80.jpg,Insect Damage,618,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/82.jpg,Insect Damage,619,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/83.jpg,Insect Damage,620,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/84.jpg,Insect Damage,621,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/86.jpg,Insect Damage,622,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/87.jpg,Insect Damage,623,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/88.jpg,Insect Damage,624,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/92.jpg,Insect Damage,625,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/95.jpg,Insect Damage,626,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/97.jpg,Insect Damage,627,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/98.jpg,Insect Damage,628,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Insect Damage/99.jpg,Insect Damage,629,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/101.jpg,Powdery Mildew,630,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/104.jpg,Powdery Mildew,631,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/105.jpg,Powdery Mildew,632,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/112.jpg,Powdery Mildew,633,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/114.jpg,Powdery Mildew,634,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/118.jpg,Powdery Mildew,635,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/119.jpg,Powdery Mildew,636,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/120.jpg,Powdery Mildew,637,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/123.jpg,Powdery Mildew,638,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/125.jpg,Powdery Mildew,639,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/134.jpg,Powdery Mildew,640,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/137.jpg,Powdery Mildew,641,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/141.jpg,Powdery Mildew,642,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/148.jpg,Powdery Mildew,643,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/150.jpg,Powdery Mildew,644,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/169.jpg,Powdery Mildew,645,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/17.jpg,Powdery Mildew,646,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/170.jpg,Powdery Mildew,647,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/183.jpg,Powdery Mildew,648,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/185.jpg,Powdery Mildew,649,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/187.jpg,Powdery Mildew,650,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/192.jpg,Powdery Mildew,651,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/197.jpg,Powdery Mildew,653,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/203.jpg,Powdery Mildew,654,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/204.jpg,Powdery Mildew,655,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/21.jpg,Powdery Mildew,656,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/212.jpg,Powdery Mildew,657,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/214.jpg,Powdery Mildew,658,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/219.jpg,Powdery Mildew,659,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/224.jpg,Powdery Mildew,660,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/225.jpg,Powdery Mildew,661,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/228.jpg,Powdery Mildew,662,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/229.jpg,Powdery Mildew,663,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/23.jpg,Powdery Mildew,664,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/231.jpg,Powdery Mildew,665,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/233.jpg,Powdery Mildew,666,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/236.jpg,Powdery Mildew,667,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/24.jpg,Powdery Mildew,668,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/243.jpg,Powdery Mildew,669,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/249.jpg,Powdery Mildew,670,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/250.jpg,Powdery Mildew,671,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/261.jpg,Powdery Mildew,672,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/262.jpg,Powdery Mildew,673,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/264.jpg,Powdery Mildew,674,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/267.jpg,Powdery Mildew,675,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/268.jpg,Powdery Mildew,676,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/27.jpg,Powdery Mildew,677,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/272.jpg,Powdery Mildew,678,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/273.jpg,Powdery Mildew,679,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/276.jpg,Powdery Mildew,680,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/285.jpg,Powdery Mildew,681,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/286.jpg,Powdery Mildew,682,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/287.jpg,Powdery Mildew,683,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/289.jpg,Powdery Mildew,684,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/290.jpg,Powdery Mildew,685,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/297.jpg,Powdery Mildew,686,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/35.jpg,Powdery Mildew,687,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/42.jpg,Powdery Mildew,688,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/48.jpg,Powdery Mildew,689,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/5.jpg,Powdery Mildew,690,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/56.jpg,Powdery Mildew,691,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/57.jpg,Powdery Mildew,692,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/6.jpg,Powdery Mildew,693,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/65.jpg,Powdery Mildew,694,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/66.jpg,Powdery Mildew,695,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/68.jpg,Powdery Mildew,696,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/7.jpg,Powdery Mildew,697,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/71.jpg,Powdery Mildew,698,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/76.jpg,Powdery Mildew,699,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/80.jpg,Powdery Mildew,700,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/86.jpg,Powdery Mildew,701,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/89.jpg,Powdery Mildew,702,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/94.jpg,Powdery Mildew,703,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Powdery Mildew/97.jpg,Powdery Mildew,704,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/1.jpg,Yellow Leaf,705,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/10.jpg,Yellow Leaf,706,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/100.jpg,Yellow Leaf,707,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/101.jpg,Yellow Leaf,708,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/102.jpg,Yellow Leaf,709,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/103.jpg,Yellow Leaf,710,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/104.jpg,Yellow Leaf,711,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/105.jpg,Yellow Leaf,712,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/106.jpg,Yellow Leaf,713,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/107.jpg,Yellow Leaf,714,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/108.jpg,Yellow Leaf,715,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/109.jpg,Yellow Leaf,716,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/11.jpg,Yellow Leaf,717,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/110.jpg,Yellow Leaf,718,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/111.jpg,Yellow Leaf,719,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/112.jpg,Yellow Leaf,720,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/113.jpg,Yellow Leaf,721,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/114.jpg,Yellow Leaf,722,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/115.jpg,Yellow Leaf,723,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/116.jpg,Yellow Leaf,724,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/117.jpg,Yellow Leaf,725,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/118.jpg,Yellow Leaf,726,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/119.jpg,Yellow Leaf,727,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/12.jpg,Yellow Leaf,728,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/120.jpg,Yellow Leaf,729,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/121.jpg,Yellow Leaf,730,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/122.jpg,Yellow Leaf,731,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/123.jpg,Yellow Leaf,732,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/124.jpg,Yellow Leaf,733,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/125.jpg,Yellow Leaf,734,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/126.jpg,Yellow Leaf,735,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/127.jpg,Yellow Leaf,736,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/128.jpg,Yellow Leaf,737,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/129.jpg,Yellow Leaf,738,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/13.jpg,Yellow Leaf,739,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/130.jpg,Yellow Leaf,740,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/131.jpg,Yellow Leaf,741,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/132.jpg,Yellow Leaf,742,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/133.jpg,Yellow Leaf,743,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/134.jpg,Yellow Leaf,744,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/135.jpg,Yellow Leaf,745,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/136.jpg,Yellow Leaf,746,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/137.jpg,Yellow Leaf,747,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/138.jpg,Yellow Leaf,748,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/139.jpg,Yellow Leaf,749,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/14.jpg,Yellow Leaf,750,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/140.jpg,Yellow Leaf,751,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/141.jpg,Yellow Leaf,752,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/142.jpg,Yellow Leaf,753,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/143.jpg,Yellow Leaf,754,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/144.jpg,Yellow Leaf,755,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/145.jpg,Yellow Leaf,756,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/146.jpg,Yellow Leaf,757,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/147.jpg,Yellow Leaf,758,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/148.jpg,Yellow Leaf,759,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/149.jpg,Yellow Leaf,760,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/15.jpg,Yellow Leaf,761,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/150.jpg,Yellow Leaf,762,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/151.jpg,Yellow Leaf,763,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/152.jpg,Yellow Leaf,764,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/153.jpg,Yellow Leaf,765,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/154.jpg,Yellow Leaf,766,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/155.jpg,Yellow Leaf,767,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/156.jpg,Yellow Leaf,768,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/157.jpg,Yellow Leaf,769,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/158.jpg,Yellow Leaf,770,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/159.jpg,Yellow Leaf,771,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/16.jpg,Yellow Leaf,772,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/160.jpg,Yellow Leaf,773,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/161.jpg,Yellow Leaf,774,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/162.jpg,Yellow Leaf,775,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/163.jpg,Yellow Leaf,776,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/164.jpg,Yellow Leaf,777,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/165.jpg,Yellow Leaf,778,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/166.jpg,Yellow Leaf,779,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/167.jpg,Yellow Leaf,780,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/168.jpg,Yellow Leaf,781,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/169.jpg,Yellow Leaf,782,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/17.jpg,Yellow Leaf,783,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/170.jpg,Yellow Leaf,784,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/171.jpg,Yellow Leaf,785,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/172.jpg,Yellow Leaf,786,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/173.jpg,Yellow Leaf,787,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/174.jpg,Yellow Leaf,788,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/175.jpg,Yellow Leaf,789,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/176.jpg,Yellow Leaf,790,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/177.jpg,Yellow Leaf,791,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/178.jpg,Yellow Leaf,792,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/179.jpg,Yellow Leaf,793,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/18.jpg,Yellow Leaf,794,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/180.jpg,Yellow Leaf,795,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/181.jpg,Yellow Leaf,796,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/182.jpg,Yellow Leaf,797,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/183.jpg,Yellow Leaf,798,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/184.jpg,Yellow Leaf,799,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/185.jpg,Yellow Leaf,800,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/186.jpg,Yellow Leaf,801,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/187.jpg,Yellow Leaf,802,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/188.jpg,Yellow Leaf,803,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/189.jpg,Yellow Leaf,804,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/19.jpg,Yellow Leaf,805,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/190.jpg,Yellow Leaf,806,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/191.jpg,Yellow Leaf,807,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/192.jpg,Yellow Leaf,808,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/193.jpg,Yellow Leaf,809,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/194.jpg,Yellow Leaf,810,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/195.jpg,Yellow Leaf,811,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/196.jpg,Yellow Leaf,812,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/197.jpg,Yellow Leaf,813,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/198.jpg,Yellow Leaf,814,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/199.jpg,Yellow Leaf,815,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/2.jpg,Yellow Leaf,816,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/20.jpg,Yellow Leaf,817,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/200.jpg,Yellow Leaf,818,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/201.jpg,Yellow Leaf,819,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/202.jpg,Yellow Leaf,820,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/203.jpg,Yellow Leaf,821,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/204.jpg,Yellow Leaf,822,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/205.jpg,Yellow Leaf,823,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/206.jpg,Yellow Leaf,824,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/207.jpg,Yellow Leaf,825,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/208.jpg,Yellow Leaf,826,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/209.jpg,Yellow Leaf,827,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/21.jpg,Yellow Leaf,828,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/210.jpg,Yellow Leaf,829,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/211.jpg,Yellow Leaf,830,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/212.jpg,Yellow Leaf,831,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/213.jpg,Yellow Leaf,832,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/214.jpg,Yellow Leaf,833,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/215.jpg,Yellow Leaf,834,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/216.jpg,Yellow Leaf,835,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/217.jpg,Yellow Leaf,836,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/218.jpg,Yellow Leaf,837,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/219.jpg,Yellow Leaf,838,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/22.jpg,Yellow Leaf,839,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/220.jpg,Yellow Leaf,840,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/221.jpg,Yellow Leaf,841,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/222.jpg,Yellow Leaf,842,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/223.jpg,Yellow Leaf,843,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/224.jpg,Yellow Leaf,844,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/225.jpg,Yellow Leaf,845,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/226.jpg,Yellow Leaf,846,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/227.jpg,Yellow Leaf,847,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/228.jpg,Yellow Leaf,848,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/229.jpg,Yellow Leaf,849,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/23.jpg,Yellow Leaf,850,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/230.jpg,Yellow Leaf,851,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/231.jpg,Yellow Leaf,852,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/232.jpg,Yellow Leaf,853,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/233.jpg,Yellow Leaf,854,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/234.jpg,Yellow Leaf,855,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/235.jpg,Yellow Leaf,856,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/236.jpg,Yellow Leaf,857,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/237.jpg,Yellow Leaf,858,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/238.jpg,Yellow Leaf,859,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/239.jpg,Yellow Leaf,860,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/24.jpg,Yellow Leaf,861,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/240.jpg,Yellow Leaf,862,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/241.jpg,Yellow Leaf,863,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/242.jpg,Yellow Leaf,864,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/243.jpg,Yellow Leaf,865,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/244.jpg,Yellow Leaf,866,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/245.jpg,Yellow Leaf,867,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/246.jpg,Yellow Leaf,868,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/247.jpg,Yellow Leaf,869,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/248.jpg,Yellow Leaf,870,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/249.jpg,Yellow Leaf,871,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/25.jpg,Yellow Leaf,872,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/250.jpg,Yellow Leaf,873,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/251.jpg,Yellow Leaf,874,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/252.jpg,Yellow Leaf,875,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/253.jpg,Yellow Leaf,876,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/254.jpg,Yellow Leaf,877,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/255.jpg,Yellow Leaf,878,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/256.jpg,Yellow Leaf,879,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/257.jpg,Yellow Leaf,880,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/258.jpg,Yellow Leaf,881,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/259.jpg,Yellow Leaf,882,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/26.jpg,Yellow Leaf,883,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/260.jpg,Yellow Leaf,884,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/261.jpg,Yellow Leaf,885,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/262.jpg,Yellow Leaf,886,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/263.jpg,Yellow Leaf,887,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/264.jpg,Yellow Leaf,888,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/265.jpg,Yellow Leaf,889,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/266.jpg,Yellow Leaf,890,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/267.jpg,Yellow Leaf,891,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/268.jpg,Yellow Leaf,892,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/269.jpg,Yellow Leaf,893,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/27.jpg,Yellow Leaf,894,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/270.jpg,Yellow Leaf,895,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/271.jpg,Yellow Leaf,896,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/272.jpg,Yellow Leaf,897,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/273.jpg,Yellow Leaf,898,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/274.jpg,Yellow Leaf,899,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/275.jpg,Yellow Leaf,900,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/276.jpg,Yellow Leaf,901,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/277.jpg,Yellow Leaf,902,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/278.jpg,Yellow Leaf,903,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/279.jpg,Yellow Leaf,904,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/28.jpg,Yellow Leaf,905,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/280.jpg,Yellow Leaf,906,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/281.jpg,Yellow Leaf,907,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/282.jpg,Yellow Leaf,908,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/283.jpg,Yellow Leaf,909,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/284.jpg,Yellow Leaf,910,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/285.jpg,Yellow Leaf,911,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/286.jpg,Yellow Leaf,912,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/287.jpg,Yellow Leaf,913,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/288.jpg,Yellow Leaf,914,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/289.jpg,Yellow Leaf,915,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/29.jpg,Yellow Leaf,916,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/290.jpg,Yellow Leaf,917,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/291.jpg,Yellow Leaf,918,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/292.jpg,Yellow Leaf,919,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/293.jpg,Yellow Leaf,920,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/294.jpg,Yellow Leaf,921,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/295.jpg,Yellow Leaf,922,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/296.jpg,Yellow Leaf,923,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/297.jpg,Yellow Leaf,924,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/298.jpg,Yellow Leaf,821,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/299.jpg,Yellow Leaf,925,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/3.jpg,Yellow Leaf,926,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/30.jpg,Yellow Leaf,927,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/300.jpg,Yellow Leaf,928,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/31.jpg,Yellow Leaf,929,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/32.jpg,Yellow Leaf,930,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/33.jpg,Yellow Leaf,931,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/34.jpg,Yellow Leaf,932,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/35.jpg,Yellow Leaf,933,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/36.jpg,Yellow Leaf,934,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/37.jpg,Yellow Leaf,935,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/38.jpg,Yellow Leaf,936,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/39.jpg,Yellow Leaf,937,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/4.jpg,Yellow Leaf,938,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/40.jpg,Yellow Leaf,939,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/41.jpg,Yellow Leaf,940,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/42.jpg,Yellow Leaf,941,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/43.jpg,Yellow Leaf,942,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/44.jpg,Yellow Leaf,943,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/45.jpg,Yellow Leaf,944,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/46.jpg,Yellow Leaf,945,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/47.jpg,Yellow Leaf,946,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/48.jpg,Yellow Leaf,947,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/49.jpg,Yellow Leaf,948,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/5.jpg,Yellow Leaf,949,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/50.jpg,Yellow Leaf,950,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/51.jpg,Yellow Leaf,951,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/52.jpg,Yellow Leaf,952,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/53.jpg,Yellow Leaf,953,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/54.jpg,Yellow Leaf,954,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/55.jpg,Yellow Leaf,955,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/56.jpg,Yellow Leaf,956,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/57.jpg,Yellow Leaf,957,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/58.jpg,Yellow Leaf,958,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/59.jpg,Yellow Leaf,959,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/6.jpg,Yellow Leaf,960,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/60.jpg,Yellow Leaf,961,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/61.jpg,Yellow Leaf,962,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/62.jpg,Yellow Leaf,963,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/63.jpg,Yellow Leaf,964,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/64.jpg,Yellow Leaf,965,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/65.jpg,Yellow Leaf,966,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/66.jpg,Yellow Leaf,967,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/67.jpg,Yellow Leaf,968,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/68.jpg,Yellow Leaf,969,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/69.jpg,Yellow Leaf,970,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/7.jpg,Yellow Leaf,971,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/70.jpg,Yellow Leaf,972,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/71.jpg,Yellow Leaf,973,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/72.jpg,Yellow Leaf,974,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/73.jpg,Yellow Leaf,975,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/74.jpg,Yellow Leaf,976,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/75.jpg,Yellow Leaf,977,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/76.jpg,Yellow Leaf,978,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/77.jpg,Yellow Leaf,979,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/78.jpg,Yellow Leaf,980,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/79.jpg,Yellow Leaf,981,test
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/8.jpg,Yellow Leaf,982,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/80.jpg,Yellow Leaf,983,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/81.jpg,Yellow Leaf,984,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/82.jpg,Yellow Leaf,985,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/83.jpg,Yellow Leaf,986,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/84.jpg,Yellow Leaf,987,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/85.jpg,Yellow Leaf,988,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/86.jpg,Yellow Leaf,989,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/87.jpg,Yellow Leaf,990,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/88.jpg,Yellow Leaf,991,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/89.jpg,Yellow Leaf,992,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/9.jpg,Yellow Leaf,993,val
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/90.jpg,Yellow Leaf,994,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/91.jpg,Yellow Leaf,995,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/92.jpg,Yellow Leaf,996,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/93.jpg,Yellow Leaf,997,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/94.jpg,Yellow Leaf,998,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/95.jpg,Yellow Leaf,999,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/96.jpg,Yellow Leaf,1000,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/97.jpg,Yellow Leaf,1001,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/98.jpg,Yellow Leaf,1002,train
+data/raw/extracted/Jujubi Dataset verification/Jujubi dataset/Yellow Leaf/99.jpg,Yellow Leaf,1003,test

@@ -1,0 +1,20 @@
+,,acc,acc,macro_f1,macro_f1
+,,mean,std,mean,std
+test,setting,,,,
+test,v2 image (as trained),0.863,0.028,0.853,0.026
+test,image only,0.863,0.003,0.846,0.008
+new39,v2 image (as trained),0.778,0.082,0.833,0.073
+new39,image only,0.752,0.059,0.794,0.061
+old45,v2 image (as trained),0.896,0.071,0.934,0.05
+old45,image only,0.874,0.071,0.907,0.062
+test,"image + env, alpha=0, env SIMULATED",0.864,0.017,0.852,0.017
+new39,"image + env, alpha=0, env SIMULATED",0.771,0.063,0.824,0.059
+old45,"image + env, alpha=0, env SIMULATED",0.893,0.046,0.933,0.032
+test,"image + env, alpha=0.5, env SIMULATED",0.87,0.024,0.857,0.025
+new39,"image + env, alpha=0.5, env SIMULATED",0.781,0.08,0.828,0.073
+old45,"image + env, alpha=0.5, env SIMULATED",0.899,0.052,0.934,0.035
+test,"image + env, alpha=1, env SIMULATED",0.923,0.022,0.907,0.025
+new39,"image + env, alpha=1, env SIMULATED",0.865,0.055,0.873,0.053
+new39,"image + env, alpha=1, env REAL (EXIF dates)",0.556,0.11,0.603,0.145
+old45,"image + env, alpha=1, env SIMULATED",0.924,0.037,0.936,0.029
+old45,"image + env, alpha=1, env REAL (EXIF dates)",0.683,0.129,0.766,0.141

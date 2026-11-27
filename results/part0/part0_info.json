@@ -1,0 +1,33 @@
+{
+  "zip_sha256": "06b65b46937d96f5970933dc5ca1656f25a6fa00caaedd9a6d41cbd30bf9eda5",
+  "zip_sha256_matches_expected": true,
+  "n_images": 1009,
+  "sizes": [
+    {
+      "width": 224,
+      "height": 224,
+      "n": 1009
+    }
+  ],
+  "modes": {
+    "RGB": 1009
+  },
+  "images_with_exif": 0,
+  "verification_certificates": [
+    "Syndrome&medicine verification certificate.pdf",
+    "diesease verification certificate.pdf"
+  ],
+  "grouping_rule": "union-find over human-confirmed same-leaf pairs; candidates = EfficientNet-B0 cosine >= 0.90 OR pHash-16 Hamming <= 40",
+  "confirmed_same_leaf_pairs": 5,
+  "REJECTED_rule_phash64_le6_pairs": 223,
+  "REJECTED_rule_note": "64-bit pHash <= 6 links visually different leaves; diagnostic only",
+  "n_groups": 1004,
+  "group_size_distribution": {
+    "1": 999,
+    "2": 5
+  },
+  "exact_duplicate_sets": 0,
+  "cross_class_groups": 0,
+  "n_contact_sheets": 31,
+  "n_excluded": 5
+}

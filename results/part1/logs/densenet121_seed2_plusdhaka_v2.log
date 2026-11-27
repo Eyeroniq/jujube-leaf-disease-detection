@@ -1,0 +1,18 @@
+[densenet121_seed2_plusdhaka_v2] +994 extra TRAIN images: {'Healthy': 371, 'Yellow Leaf': 302, 'Anthracnose': 201, 'Powdery Mildew': 94, 'Insect Damage': 26}
+[densenet121_seed2_plusdhaka_v2] +174 extra XVAL images: {'Healthy': 65, 'Yellow Leaf': 53, 'Anthracnose': 35, 'Powdery Mildew': 17, 'Insect Damage': 4}
+[densenet121_seed2_plusdhaka_v2] ep01 loss 0.9098 val F1 0.6671 acc 0.6908 | dhaka-val F1 0.6049 | score 0.6360 (248s)
+[densenet121_seed2_plusdhaka_v2] ep02 loss 0.7095 val F1 0.6543 acc 0.6711 | dhaka-val F1 0.4945 | score 0.5744 (245s)
+[densenet121_seed2_plusdhaka_v2] ep03 loss 0.6357 val F1 0.8132 acc 0.8487 | dhaka-val F1 0.6072 | score 0.7102 (241s)
+[densenet121_seed2_plusdhaka_v2] ep04 loss 0.5625 val F1 0.7982 acc 0.8487 | dhaka-val F1 0.6897 | score 0.7440 (242s)
+[densenet121_seed2_plusdhaka_v2] ep05 loss 0.5047 val F1 0.7977 acc 0.8289 | dhaka-val F1 0.6889 | score 0.7433 (245s)
+[densenet121_seed2_plusdhaka_v2] ep06 loss 0.4883 val F1 0.7873 acc 0.8026 | dhaka-val F1 0.6413 | score 0.7143 (244s)
+[densenet121_seed2_plusdhaka_v2] ep07 loss 0.4543 val F1 0.8165 acc 0.8421 | dhaka-val F1 0.5968 | score 0.7066 (243s)
+[densenet121_seed2_plusdhaka_v2] ep08 loss 0.4046 val F1 0.8258 acc 0.8553 | dhaka-val F1 0.7047 | score 0.7652 (244s)
+[densenet121_seed2_plusdhaka_v2] ep09 loss 0.3536 val F1 0.8469 acc 0.8553 | dhaka-val F1 0.6598 | score 0.7533 (243s)
+[densenet121_seed2_plusdhaka_v2] ep10 loss 0.3097 val F1 0.8230 acc 0.8487 | dhaka-val F1 0.7526 | score 0.7878 (244s)
+[densenet121_seed2_plusdhaka_v2] ep11 loss 0.2791 val F1 0.8520 acc 0.8750 | dhaka-val F1 0.6431 | score 0.7475 (246s)
+[densenet121_seed2_plusdhaka_v2] ep12 loss 0.2670 val F1 0.8083 acc 0.8421 | dhaka-val F1 0.6658 | score 0.7370 (242s)
+[densenet121_seed2_plusdhaka_v2] ep13 loss 0.2232 val F1 0.8031 acc 0.8289 | dhaka-val F1 0.6741 | score 0.7386 (243s)
+[densenet121_seed2_plusdhaka_v2] ep14 loss 0.2202 val F1 0.7942 acc 0.8158 | dhaka-val F1 0.6765 | score 0.7353 (243s)
+[densenet121_seed2_plusdhaka_v2] early stop at epoch 14
+[densenet121_seed2_plusdhaka_v2] done: best val F1 0.7878 @ep10, 57.1 min

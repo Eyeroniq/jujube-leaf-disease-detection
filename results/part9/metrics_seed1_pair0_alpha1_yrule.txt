@@ -1,0 +1,159 @@
+====================================================================================================
+IMAGE ONLY vs IMAGE + ENVIRONMENT   (environment = SIMULATED dates + ASSUMED yellow-leaf dryness rule)
+====================================================================================================
+
+1) Mean +- sd over 3 v2 seeds x 5 simulated pairings (headline numbers)
+
+                     test set      image acc  image+env acc     gain image macro-F1 image+env macro-F1 image+env acc, REAL dates
+39 Dhaka photos (independent) 0.778 +- 0.082 0.865 +- 0.055 +8.7 pts          0.833              0.873                     0.556
+          45 old Dhaka photos 0.896 +- 0.071 0.924 +- 0.037 +2.8 pts          0.934              0.936                     0.683
+          Original test split 0.863 +- 0.028 0.923 +- 0.022 +6.0 pts          0.853              0.907                       NaN
+
+2) One run in detail: v2 seed 1, simulated pairing seed 0, alpha 1 (fusion settings chosen by CV on the fitting photos: L2 0.01, learn offsets True)
+
+----------------------------------------------------------------------------------------------------
+Original test split  (n = 150)
+  [IMAGE ONLY (v2)]
+    accuracy          0.867  (130/150)
+    macro-F1          0.859  (over the 5 classes present)
+    weighted-F1       0.867
+    mean confidence   0.886  (correct 0.917, wrong 0.691)
+    ECE (10 bins)     0.029   log-loss 0.382
+                    precision    recall  f1-score   support
+    
+       Anthracnose      0.875     0.757     0.812        37
+           Healthy      1.000     0.967     0.983        30
+     Insect Damage      0.857     0.889     0.873        27
+    Powdery Mildew      0.667     0.909     0.769        11
+       Yellow Leaf      0.848     0.867     0.857        45
+    
+          accuracy                          0.867       150
+         macro avg      0.849     0.878     0.859       150
+      weighted avg      0.873     0.867     0.867       150
+    
+    confusion matrix:
+                         pred Anthracnos  pred Healthy  pred Insect Dam  pred Powdery Mi  pred Yellow Lea
+    true Anthracnose                  28             0                2                1                6
+    true Healthy                       0            29                1                0                0
+    true Insect Damage                 1             0               24                2                0
+    true Powdery Mildew                0             0                0               10                1
+    true Yellow Leaf                   3             0                1                2               39
+
+  [IMAGE + ENVIRONMENT (SIMULATED)]
+    accuracy          0.913  (137/150)
+    macro-F1          0.897  (over the 5 classes present)
+    weighted-F1       0.914
+    mean confidence   0.925  (correct 0.947, wrong 0.696)
+    ECE (10 bins)     0.035   log-loss 0.220
+                    precision    recall  f1-score   support
+    
+       Anthracnose      0.909     0.811     0.857        37
+           Healthy      1.000     0.967     0.983        30
+     Insect Damage      0.833     0.926     0.877        27
+    Powdery Mildew      0.714     0.909     0.800        11
+       Yellow Leaf      0.977     0.956     0.966        45
+    
+          accuracy                          0.913       150
+         macro avg      0.887     0.914     0.897       150
+      weighted avg      0.920     0.913     0.914       150
+    
+    confusion matrix:
+                         pred Anthracnos  pred Healthy  pred Insect Dam  pred Powdery Mi  pred Yellow Lea
+    true Anthracnose                  30             0                3                3                1
+    true Healthy                       0            29                1                0                0
+    true Insect Damage                 1             0               25                1                0
+    true Powdery Mildew                1             0                0               10                0
+    true Yellow Leaf                   1             0                1                0               43
+
+----------------------------------------------------------------------------------------------------
+39 Dhaka photos (independent)  (n = 39)
+  [IMAGE ONLY (v2)]
+    accuracy          0.718  (28/39)
+    macro-F1          0.778  (over the 3 classes present)
+    weighted-F1       0.795
+    mean confidence   0.799  (correct 0.830, wrong 0.720)
+    ECE (10 bins)     0.211   log-loss 0.737
+                    precision    recall  f1-score   support
+    
+       Anthracnose      0.889     0.533     0.667        15
+           Healthy      1.000     1.000     1.000        15
+    Powdery Mildew      0.833     0.556     0.667         9
+    
+         micro avg      0.933     0.718     0.812        39
+         macro avg      0.907     0.696     0.778        39
+      weighted avg      0.919     0.718     0.795        39
+    
+    confusion matrix:
+                         pred Anthracnos  pred Healthy  pred Insect Dam  pred Powdery Mi  pred Yellow Lea
+    true Anthracnose                   8             0                0                1                6
+    true Healthy                       0            15                0                0                0
+    true Powdery Mildew                1             0                2                5                1
+
+  [IMAGE + ENVIRONMENT (SIMULATED)]
+    accuracy          0.872  (34/39)
+    macro-F1          0.872  (over the 3 classes present)
+    weighted-F1       0.891
+    mean confidence   0.834  (correct 0.863, wrong 0.636)
+    ECE (10 bins)     0.082   log-loss 0.331
+                    precision    recall  f1-score   support
+    
+       Anthracnose      0.867     0.867     0.867        15
+           Healthy      1.000     1.000     1.000        15
+    Powdery Mildew      0.857     0.667     0.750         9
+    
+         micro avg      0.919     0.872     0.895        39
+         macro avg      0.908     0.844     0.872        39
+      weighted avg      0.916     0.872     0.891        39
+    
+    confusion matrix:
+                         pred Anthracnos  pred Healthy  pred Insect Dam  pred Powdery Mi  pred Yellow Lea
+    true Anthracnose                  13             0                0                1                1
+    true Healthy                       0            15                0                0                0
+    true Powdery Mildew                2             0                1                6                0
+
+----------------------------------------------------------------------------------------------------
+45 old Dhaka photos  (n = 45)
+  [IMAGE ONLY (v2)]
+    accuracy          0.867  (39/45)
+    macro-F1          0.926  (over the 3 classes present)
+    weighted-F1       0.926
+    mean confidence   0.828  (correct 0.867, wrong 0.577)
+    ECE (10 bins)     0.112   log-loss 0.377
+                    precision    recall  f1-score   support
+    
+       Anthracnose      1.000     0.800     0.889        15
+           Healthy      1.000     1.000     1.000        15
+    Powdery Mildew      1.000     0.800     0.889        15
+    
+         micro avg      1.000     0.867     0.929        45
+         macro avg      1.000     0.867     0.926        45
+      weighted avg      1.000     0.867     0.926        45
+    
+    confusion matrix:
+                         pred Anthracnos  pred Healthy  pred Insect Dam  pred Powdery Mi  pred Yellow Lea
+    true Anthracnose                  12             0                0                0                3
+    true Healthy                       0            15                0                0                0
+    true Powdery Mildew                0             0                2               12                1
+
+  [IMAGE + ENVIRONMENT (SIMULATED)]
+    accuracy          0.867  (39/45)
+    macro-F1          0.894  (over the 3 classes present)
+    weighted-F1       0.894
+    mean confidence   0.892  (correct 0.932, wrong 0.634)
+    ECE (10 bins)     0.090   log-loss 0.308
+                    precision    recall  f1-score   support
+    
+       Anthracnose      0.917     0.733     0.815        15
+           Healthy      1.000     1.000     1.000        15
+    Powdery Mildew      0.867     0.867     0.867        15
+    
+         micro avg      0.929     0.867     0.897        45
+         macro avg      0.928     0.867     0.894        45
+      weighted avg      0.928     0.867     0.894        45
+    
+    confusion matrix:
+                         pred Anthracnos  pred Healthy  pred Insect Dam  pred Powdery Mi  pred Yellow Lea
+    true Anthracnose                  11             0                2                2                0
+    true Healthy                       0            15                0                0                0
+    true Powdery Mildew                1             0                1               13                0
+

@@ -1,0 +1,85 @@
+test_set,file,max_inliers,closest_extra_train
+new39,anthracnose/anthracnose_01.jpg,4,data/clean/dhaka_crops/Anthracnose/IMG_20250323_124032.jpg
+new39,anthracnose/anthracnose_02.jpg,4,data/clean/dhaka_crops/Yellow Leaf/IMG_20250323_155111.jpg
+new39,anthracnose/anthracnose_03.jpg,5,data/clean/dhaka_crops/Anthracnose/IMG_20250323_203519_583.jpg
+new39,anthracnose/anthracnose_04.jpg,4,data/clean/dhaka_crops/Yellow Leaf/IMG20250323191249.jpg
+new39,anthracnose/anthracnose_05.jpg,4,data/clean/dhaka_crops/Yellow Leaf/IMG_20250323_145616.jpg
+new39,anthracnose/anthracnose_06.jpg,4,data/clean/dhaka_crops/Anthracnose/IMG_20250323_133612_076.jpg
+new39,anthracnose/anthracnose_07.jpg,19,data/clean/dhaka_crops/Anthracnose/IMG_20250323_203424_054.jpg
+new39,anthracnose/anthracnose_08.jpg,7,data/clean/dhaka_crops/Insect Damage/IMG_20250323_145742.jpg
+new39,anthracnose/anthracnose_09.jpg,20,data/clean/dhaka_crops/Anthracnose/IMG_20250323_125814.jpg
+new39,anthracnose/anthracnose_10.jpg,5,data/clean/dhaka_crops/Powdery Mildew/IMG_20250323_203509_445.jpg
+new39,anthracnose/anthracnose_11.jpg,4,data/clean/dhaka_crops/Anthracnose/IMG_20250323_203459_495.jpg
+new39,anthracnose/anthracnose_12.jpg,5,data/clean/dhaka_crops/Anthracnose/IMG_20250323_130614.jpg
+new39,anthracnose/anthracnose_13.jpg,16,data/clean/dhaka_crops/Anthracnose/IMG_20250323_125814.jpg
+new39,anthracnose/anthracnose_14.jpg,6,data/clean/dhaka_crops/Anthracnose/IMG_20250323_122742.jpg
+new39,anthracnose/anthracnose_15.jpg,5,data/clean/dhaka_crops/Yellow Leaf/IMG_20250323_203505_256.jpg
+new39,healthy/healthy_01.jpg,8,data/clean/dhaka_crops/Healthy/IMG_25-03-19_11-23-50-149 (36).jpg
+new39,healthy/healthy_02.jpg,6,data/clean/dhaka_crops/Healthy/IMG_20250318_151056.jpg
+new39,healthy/healthy_03.jpg,8,data/clean/dhaka_crops/Healthy/IMG_20250318_130032.jpg
+new39,healthy/healthy_04.jpg,6,data/clean/dhaka_crops/Healthy/IMG_20250318_130518.jpg
+new39,healthy/healthy_05.jpg,11,data/clean/dhaka_crops/Healthy/IMG_20250318_145847.jpg
+new39,healthy/healthy_06.jpg,5,data/clean/dhaka_crops/Healthy/IMG_20250319_102106.jpg
+new39,healthy/healthy_07.jpg,7,data/clean/dhaka_crops/Healthy/IMG_20250319_102544.jpg
+new39,healthy/healthy_08.jpg,4,data/clean/dhaka_crops/Healthy/IMG_25-03-19_11-23-50-149 (21).jpg
+new39,healthy/healthy_09.jpg,4,data/clean/dhaka_crops/Healthy/IMG_25-03-19_20-19-06-080 (15).jpg
+new39,healthy/healthy_10.jpg,5,data/clean/dhaka_crops/Healthy/IMG_20250319_093840.jpg
+new39,healthy/healthy_11.jpg,4,data/clean/dhaka_crops/Healthy/IMG_20250319_102121.jpg
+new39,healthy/healthy_12.jpg,6,data/clean/dhaka_crops/Healthy/IMG_20250318_145847.jpg
+new39,healthy/healthy_13.jpg,5,data/clean/dhaka_crops/Healthy/IMG_20250318_150737.jpg
+new39,healthy/healthy_14.jpg,5,data/clean/dhaka_crops/Healthy/IMG_20250318_151050.jpg
+new39,healthy/healthy_15.jpg,5,data/clean/dhaka_crops/Healthy/IMG_20250318_150654.jpg
+new39,powdery_mildew/powdery_mildew_01.jpg,16,data/clean/dhaka_crops/Anthracnose/IMG_20250323_203424_054.jpg
+new39,powdery_mildew/powdery_mildew_02.jpg,5,data/clean/dhaka_crops/Yellow Leaf/IMG_20250323_155223.jpg
+new39,powdery_mildew/powdery_mildew_03.jpg,5,data/clean/dhaka_crops/Yellow Leaf/IMG_20250323_154353.jpg
+new39,powdery_mildew/powdery_mildew_04.jpg,8,data/clean/dhaka_crops/Powdery Mildew/IMG_20250323_203552_774.jpg
+new39,powdery_mildew/powdery_mildew_05.jpg,48,data/clean/dhaka_crops/Anthracnose/IMG_20250323_203424_054.jpg
+new39,powdery_mildew/powdery_mildew_06.jpg,6,data/clean/dhaka_crops/Healthy/IMG_25-03-19_11-23-50-149 (20).jpg
+new39,powdery_mildew/powdery_mildew_07.jpg,9,data/clean/dhaka_crops/Anthracnose/IMG_20250323_203424_054.jpg
+new39,powdery_mildew/powdery_mildew_08.jpg,6,data/clean/dhaka_crops/Powdery Mildew/IMG_20250323_203331_966.jpg
+new39,powdery_mildew/powdery_mildew_09.jpg,6,data/clean/dhaka_crops/Yellow Leaf/IMG_20250323_153058.jpg
+old45,anthracnose/anthracnose_01.jpg,5,data/clean/dhaka_crops/Powdery Mildew/IMG_20250323_203552_774.jpg
+old45,anthracnose/anthracnose_02.jpg,22,data/clean/dhaka_crops/Anthracnose/IMG_20250323_203547_880.jpg
+old45,anthracnose/anthracnose_03.jpg,4,data/clean/dhaka_crops/Yellow Leaf/IMG20250323191249.jpg
+old45,anthracnose/anthracnose_04.jpg,11,data/clean/dhaka_crops/Anthracnose/IMG_20250323_125814.jpg
+old45,anthracnose/anthracnose_05.jpg,25,data/clean/dhaka_crops/Anthracnose/IMG_20250323_203547_880.jpg
+old45,anthracnose/anthracnose_06.jpg,12,data/clean/dhaka_crops/Anthracnose/IMG_20250323_203424_054.jpg
+old45,anthracnose/anthracnose_07.jpg,4,data/clean/dhaka_crops/Powdery Mildew/IMG_20250323_203552_774.jpg
+old45,anthracnose/anthracnose_08.jpg,5,data/clean/dhaka_crops/Yellow Leaf/IMG_20250323_203509_928.jpg
+old45,anthracnose/anthracnose_09.jpg,7,data/clean/dhaka_crops/Powdery Mildew/IMG_20250323_121413.jpg
+old45,anthracnose/anthracnose_10.jpg,7,data/clean/dhaka_crops/Anthracnose/IMG_20250323_203519_583.jpg
+old45,anthracnose/anthracnose_11.jpg,4,data/clean/dhaka_crops/Yellow Leaf/IMG_20250323_132506_930.jpg
+old45,anthracnose/anthracnose_12.jpg,7,data/clean/dhaka_crops/Anthracnose/IMG_20250323_203519_775.jpg
+old45,anthracnose/anthracnose_13.jpg,4,data/clean/dhaka_crops/Anthracnose/IMG_20250323_203459_495.jpg
+old45,anthracnose/anthracnose_14.jpg,16,data/clean/dhaka_crops/Anthracnose/IMG_20250323_125814.jpg
+old45,anthracnose/anthracnose_15.jpg,5,data/clean/dhaka_crops/Anthracnose/IMG_20250323_154649.jpg
+old45,powdery_mildew/powdery_mildew_01.jpg,23,data/clean/dhaka_crops/Insect Damage/IMG_20250323_123104.jpg
+old45,powdery_mildew/powdery_mildew_02.jpg,6,data/clean/dhaka_crops/Powdery Mildew/IMG_20250323_134204_007.jpg
+old45,powdery_mildew/powdery_mildew_03.jpg,16,data/clean/dhaka_crops/Anthracnose/IMG_20250323_203424_054.jpg
+old45,powdery_mildew/powdery_mildew_04.jpg,8,data/clean/dhaka_crops/Anthracnose/IMG_20250323_203250_800.jpg
+old45,powdery_mildew/powdery_mildew_05.jpg,10,data/clean/dhaka_crops/Powdery Mildew/IMG_20250323_135918_350.jpg
+old45,powdery_mildew/powdery_mildew_06.jpg,6,data/clean/dhaka_crops/Insect Damage/IMG_20250323_123104.jpg
+old45,powdery_mildew/powdery_mildew_07.jpg,9,data/clean/dhaka_crops/Powdery Mildew/IMG_20250323_135918_350.jpg
+old45,powdery_mildew/powdery_mildew_08.jpg,5,data/clean/dhaka_crops/Insect Damage/IMG_20250323_123104.jpg
+old45,powdery_mildew/powdery_mildew_09.jpg,5,data/clean/dhaka_crops/Powdery Mildew/IMG_20250323_135918_350.jpg
+old45,powdery_mildew/powdery_mildew_10.jpg,35,data/clean/dhaka_crops/Powdery Mildew/IMG_20250323_203552_774.jpg
+old45,powdery_mildew/powdery_mildew_11.jpg,48,data/clean/dhaka_crops/Anthracnose/IMG_20250323_203424_054.jpg
+old45,powdery_mildew/powdery_mildew_12.jpg,6,data/clean/dhaka_crops/Healthy/IMG_25-03-19_11-23-50-149 (20).jpg
+old45,powdery_mildew/powdery_mildew_13.jpg,9,data/clean/dhaka_crops/Anthracnose/IMG_20250323_203424_054.jpg
+old45,powdery_mildew/powdery_mildew_14.jpg,6,data/clean/dhaka_crops/Powdery Mildew/IMG_20250323_203331_966.jpg
+old45,powdery_mildew/powdery_mildew_15.jpg,6,data/clean/dhaka_crops/Yellow Leaf/IMG_20250323_153058.jpg
+old45,healthy/healthy_01.jpg,6,data/clean/dhaka_crops/Healthy/IMG_20250318_150330.jpg
+old45,healthy/healthy_02.jpg,5,data/clean/dhaka_crops/Healthy/IMG_20250318_150737.jpg
+old45,healthy/healthy_03.jpg,9,data/clean/dhaka_crops/Healthy/IMG_20250318_145825.jpg
+old45,healthy/healthy_04.jpg,4,data/clean/dhaka_crops/Healthy/IMG_20250319_102121.jpg
+old45,healthy/healthy_05.jpg,5,data/clean/dhaka_crops/Healthy/IMG_20250319_093840.jpg
+old45,healthy/healthy_06.jpg,11,data/clean/dhaka_crops/Healthy/IMG_20250319_093756.jpg
+old45,healthy/healthy_07.jpg,6,data/clean/dhaka_crops/Healthy/Picsart_25-03-20_12-49-54-621.png
+old45,healthy/healthy_08.jpg,4,data/clean/dhaka_crops/Healthy/IMG_25-03-19_11-23-50-149 (21).jpg
+old45,healthy/healthy_09.jpg,4,data/clean/dhaka_crops/Healthy/IMG_20250318_150654.jpg
+old45,healthy/healthy_10.jpg,6,data/clean/dhaka_crops/Healthy/IMG_20250318_125324.jpg
+old45,healthy/healthy_11.jpg,11,data/clean/dhaka_crops/Healthy/IMG_20250318_145847.jpg
+old45,healthy/healthy_12.jpg,6,data/clean/dhaka_crops/Healthy/IMG_20250318_125521.jpg
+old45,healthy/healthy_13.jpg,6,data/clean/dhaka_crops/Healthy/IMG_20250319_102412.jpg
+old45,healthy/healthy_14.jpg,7,data/clean/dhaka_crops/Healthy/IMG_20250318_151231.jpg
+old45,healthy/healthy_15.jpg,6,data/clean/dhaka_crops/Healthy/IMG_20250318_151011.jpg

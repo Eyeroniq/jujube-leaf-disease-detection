@@ -1,0 +1,78 @@
+{
+  "image_encoder": "densenet121.tv_in1k",
+  "image_encoder_weights": "ImageNet (frozen; NOT the Part 1 fine-tuned checkpoint)",
+  "classes": [
+    "Anthracnose",
+    "Healthy",
+    "Powdery Mildew"
+  ],
+  "beta": 8.0,
+  "lambda": 1.0,
+  "alphas": [
+    0.0,
+    1.0
+  ],
+  "pair_seeds": [
+    0
+  ],
+  "n_folds": 5,
+  "text_C": 1.0,
+  "image_C_per_fold": [
+    0.01,
+    0.001,
+    1.0,
+    1.0,
+    0.1
+  ],
+  "n_images": 522,
+  "class_counts": [
+    246,
+    202,
+    74
+  ],
+  "settings": [
+    {
+      "tag": "B_symptom_text_LEAK",
+      "condition": "B",
+      "site": null,
+      "alpha": null
+    },
+    {
+      "tag": "A_diu_alpha0.00",
+      "condition": "A",
+      "site": "diu",
+      "alpha": 0.0
+    },
+    {
+      "tag": "C_diu_alpha1.00_SIMULATED",
+      "condition": "C",
+      "site": "diu",
+      "alpha": 1.0
+    },
+    {
+      "tag": "A_rahuri_alpha0.00",
+      "condition": "A",
+      "site": "rahuri",
+      "alpha": 0.0
+    },
+    {
+      "tag": "C_rahuri_alpha1.00_SIMULATED",
+      "condition": "C",
+      "site": "rahuri",
+      "alpha": 1.0
+    },
+    {
+      "tag": "E_diu_alpha0.00_SIMULATED_dates",
+      "condition": "E0",
+      "site": "diu",
+      "alpha": 0.0
+    },
+    {
+      "tag": "E_diu_alpha1.00_SIMULATED_dates",
+      "condition": "E",
+      "site": "diu",
+      "alpha": 1.0
+    }
+  ],
+  "runtime_min": 3.2296725948651632
+}

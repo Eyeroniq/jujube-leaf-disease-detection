@@ -1,0 +1,8 @@
+{
+  "model": "densenet121",
+  "temperature": 0.9978305948095815,
+  "tau": 0.5171218514442444,
+  "val_kept": 0.9477124183006536,
+  "test_kept_in_distribution": 0.9533333333333334,
+  "rule": "tau = 5th percentile of temperature-scaled max softmax on the seed-0 VAL split"
+}
